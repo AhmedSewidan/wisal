@@ -1,0 +1,4150 @@
+{
+  "countries": [
+    {
+      "iso2": "DZ",
+      "name_en": "Algeria",
+      "name_ar": "الجزائر",
+      "states": [
+        {
+          "name_en": "Adrar",
+          "name_ar": "أدرار"
+        },
+        {
+          "name_en": "Chlef",
+          "name_ar": "الشلف"
+        },
+        {
+          "name_en": "Laghouat",
+          "name_ar": "الأغواط"
+        },
+        {
+          "name_en": "Oum El Bouaghi",
+          "name_ar": "أم البواقي"
+        },
+        {
+          "name_en": "Batna",
+          "name_ar": "باتنة"
+        },
+        {
+          "name_en": "Béjaïa",
+          "name_ar": "بجاية"
+        },
+        {
+          "name_en": "Biskra",
+          "name_ar": "بسكرة"
+        },
+        {
+          "name_en": "Béchar",
+          "name_ar": "بشار"
+        },
+        {
+          "name_en": "Blida",
+          "name_ar": "البليدة"
+        },
+        {
+          "name_en": "Bouira",
+          "name_ar": "البويرة"
+        },
+        {
+          "name_en": "Tamanrasset",
+          "name_ar": "تمنراست"
+        },
+        {
+          "name_en": "Tébessa",
+          "name_ar": "تبسة"
+        },
+        {
+          "name_en": "Tlemcen",
+          "name_ar": "تلمسان"
+        },
+        {
+          "name_en": "Tiaret",
+          "name_ar": "تيارت"
+        },
+        {
+          "name_en": "Tizi Ouzou",
+          "name_ar": "تيزي وزو"
+        },
+        {
+          "name_en": "Algiers",
+          "name_ar": "الجزائر"
+        },
+        {
+          "name_en": "Djelfa",
+          "name_ar": "الجلفة"
+        },
+        {
+          "name_en": "Jijel",
+          "name_ar": "جيجل"
+        },
+        {
+          "name_en": "Sétif",
+          "name_ar": "سطيف"
+        },
+        {
+          "name_en": "Saïda",
+          "name_ar": "سعيدة"
+        },
+        {
+          "name_en": "Skikda",
+          "name_ar": "سكيكدة"
+        },
+        {
+          "name_en": "Sidi Bel Abbès",
+          "name_ar": "سيدي بلعباس"
+        },
+        {
+          "name_en": "Annaba",
+          "name_ar": "عنابة"
+        },
+        {
+          "name_en": "Guelma",
+          "name_ar": "قالمة"
+        },
+        {
+          "name_en": "Constantine",
+          "name_ar": "قسنطينة"
+        },
+        {
+          "name_en": "Médéa",
+          "name_ar": "المدية"
+        },
+        {
+          "name_en": "Mostaganem",
+          "name_ar": "مستغانم"
+        },
+        {
+          "name_en": "M'Sila",
+          "name_ar": "المسيلة"
+        },
+        {
+          "name_en": "Mascara",
+          "name_ar": "معسكر"
+        },
+        {
+          "name_en": "Ouargla",
+          "name_ar": "ورقلة"
+        },
+        {
+          "name_en": "Oran",
+          "name_ar": "وهران"
+        },
+        {
+          "name_en": "El Bayadh",
+          "name_ar": "البيض"
+        },
+        {
+          "name_en": "Illizi",
+          "name_ar": "إليزي"
+        },
+        {
+          "name_en": "Bordj Bou Arréridj",
+          "name_ar": "برج بوعريريج"
+        },
+        {
+          "name_en": "Boumerdès",
+          "name_ar": "بومرداس"
+        },
+        {
+          "name_en": "El Tarf",
+          "name_ar": "الطارف"
+        },
+        {
+          "name_en": "Tindouf",
+          "name_ar": "تندوف"
+        },
+        {
+          "name_en": "Tissemsilt",
+          "name_ar": "تيسمسيلت"
+        },
+        {
+          "name_en": "El Oued",
+          "name_ar": "الوادي"
+        },
+        {
+          "name_en": "Khenchela",
+          "name_ar": "خنشلة"
+        },
+        {
+          "name_en": "Souk Ahras",
+          "name_ar": "سوق أهراس"
+        },
+        {
+          "name_en": "Tipaza",
+          "name_ar": "تيبازة"
+        },
+        {
+          "name_en": "Mila",
+          "name_ar": "ميلة"
+        },
+        {
+          "name_en": "Aïn Defla",
+          "name_ar": "عين الدفلى"
+        },
+        {
+          "name_en": "Naâma",
+          "name_ar": "النعامة"
+        },
+        {
+          "name_en": "Aïn Témouchent",
+          "name_ar": "عين تيموشنت"
+        },
+        {
+          "name_en": "Ghardaïa",
+          "name_ar": "غرداية"
+        },
+        {
+          "name_en": "Relizane",
+          "name_ar": "غليزان"
+        }
+      ]
+    },
+    {
+      "iso2": "BH",
+      "name_en": "Bahrain",
+      "name_ar": "البحرين",
+      "states": [
+        {
+          "name_en": "Capital",
+          "name_ar": "العاصمة"
+        },
+        {
+          "name_en": "Muharraq",
+          "name_ar": "المحرق"
+        },
+        {
+          "name_en": "Northern",
+          "name_ar": "الشمالية"
+        },
+        {
+          "name_en": "Southern",
+          "name_ar": "الجنوبية"
+        }
+      ]
+    },
+    {
+      "iso2": "KM",
+      "name_en": "Comoros",
+      "name_ar": "جزر القمر",
+      "states": [
+        {
+          "name_en": "Grande Comore",
+          "name_ar": "القمر الكبرى"
+        },
+        {
+          "name_en": "Anjouan",
+          "name_ar": "أنجوان"
+        },
+        {
+          "name_en": "Mohéli",
+          "name_ar": "موهيلي"
+        }
+      ]
+    },
+    {
+      "iso2": "DJ",
+      "name_en": "Djibouti",
+      "name_ar": "جيبوتي",
+      "states": [
+        {
+          "name_en": "Ali Sabieh",
+          "name_ar": "علي صبيح"
+        },
+        {
+          "name_en": "Arta",
+          "name_ar": "أرتا"
+        },
+        {
+          "name_en": "Dikhil",
+          "name_ar": "دخيل"
+        },
+        {
+          "name_en": "Djibouti",
+          "name_ar": "جيبوتي"
+        },
+        {
+          "name_en": "Obock",
+          "name_ar": "أوبوك"
+        },
+        {
+          "name_en": "Tadjourah",
+          "name_ar": "تاجورة"
+        }
+      ]
+    },
+    {
+      "iso2": "EG",
+      "name_en": "Egypt",
+      "name_ar": "مصر",
+      "states": [
+        {
+          "name_en": "Cairo",
+          "name_ar": "القاهرة"
+        },
+        {
+          "name_en": "Alexandria",
+          "name_ar": "الإسكندرية"
+        },
+        {
+          "name_en": "Port Said",
+          "name_ar": "بورسعيد"
+        },
+        {
+          "name_en": "Suez",
+          "name_ar": "السويس"
+        },
+        {
+          "name_en": "Damietta",
+          "name_ar": "دمياط"
+        },
+        {
+          "name_en": "Dakahlia",
+          "name_ar": "الدقهلية"
+        },
+        {
+          "name_en": "Sharqia",
+          "name_ar": "الشرقية"
+        },
+        {
+          "name_en": "Qalyubia",
+          "name_ar": "القليوبية"
+        },
+        {
+          "name_en": "Kafr El Sheikh",
+          "name_ar": "كفر الشيخ"
+        },
+        {
+          "name_en": "Gharbia",
+          "name_ar": "الغربية"
+        },
+        {
+          "name_en": "Monufia",
+          "name_ar": "المنوفية"
+        },
+        {
+          "name_en": "Beheira",
+          "name_ar": "البحيرة"
+        },
+        {
+          "name_en": "Ismailia",
+          "name_ar": "الإسماعيلية"
+        },
+        {
+          "name_en": "Giza",
+          "name_ar": "الجيزة"
+        },
+        {
+          "name_en": "Faiyum",
+          "name_ar": "الفيوم"
+        },
+        {
+          "name_en": "Beni Suef",
+          "name_ar": "بني سويف"
+        },
+        {
+          "name_en": "Minya",
+          "name_ar": "المنيا"
+        },
+        {
+          "name_en": "Asyut",
+          "name_ar": "أسيوط"
+        },
+        {
+          "name_en": "Sohag",
+          "name_ar": "سوهاج"
+        },
+        {
+          "name_en": "Qena",
+          "name_ar": "قنا"
+        },
+        {
+          "name_en": "Aswan",
+          "name_ar": "أسوان"
+        },
+        {
+          "name_en": "Luxor",
+          "name_ar": "الأقصر"
+        },
+        {
+          "name_en": "Red Sea",
+          "name_ar": "البحر الأحمر"
+        },
+        {
+          "name_en": "New Valley",
+          "name_ar": "الوادي الجديد"
+        },
+        {
+          "name_en": "Matrouh",
+          "name_ar": "مطروح"
+        },
+        {
+          "name_en": "North Sinai",
+          "name_ar": "شمال سيناء"
+        },
+        {
+          "name_en": "South Sinai",
+          "name_ar": "جنوب سيناء"
+        }
+      ]
+    },
+    {
+      "iso2": "IQ",
+      "name_en": "Iraq",
+      "name_ar": "العراق",
+      "states": [
+        {
+          "name_en": "Baghdad",
+          "name_ar": "بغداد"
+        },
+        {
+          "name_en": "Saladin",
+          "name_ar": "صلاح الدين"
+        },
+        {
+          "name_en": "Diyala",
+          "name_ar": "ديالى"
+        },
+        {
+          "name_en": "Wasit",
+          "name_ar": "واسط"
+        },
+        {
+          "name_en": "Maysan",
+          "name_ar": "ميسان"
+        },
+        {
+          "name_en": "Al-Basrah",
+          "name_ar": "البصرة"
+        },
+        {
+          "name_en": "Dhi Qar",
+          "name_ar": "ذي قار"
+        },
+        {
+          "name_en": "Al-Muthanna",
+          "name_ar": "المثنى"
+        },
+        {
+          "name_en": "Al-Qadisiyyah",
+          "name_ar": "القادسية"
+        },
+        {
+          "name_en": "Babil",
+          "name_ar": "بابل"
+        },
+        {
+          "name_en": "Al-Karbala",
+          "name_ar": "كربلاء"
+        },
+        {
+          "name_en": "An-Najaf",
+          "name_ar": "النجف"
+        },
+        {
+          "name_en": "Al-Anbar",
+          "name_ar": "الأنبار"
+        },
+        {
+          "name_en": "Nineveh",
+          "name_ar": "نينوى"
+        },
+        {
+          "name_en": "Dohuk",
+          "name_ar": "دهوك"
+        },
+        {
+          "name_en": "Erbil",
+          "name_ar": "أربيل"
+        },
+        {
+          "name_en": "Kirkuk",
+          "name_ar": "كركوك"
+        },
+        {
+          "name_en": "Sulaymaniyah",
+          "name_ar": "السليمانية"
+        }
+      ]
+    },
+    {
+      "iso2": "JO",
+      "name_en": "Jordan",
+      "name_ar": "الأردن",
+      "states": [
+        {
+          "name_en": "Amman",
+          "name_ar": "عمان"
+        },
+        {
+          "name_en": "Irbid",
+          "name_ar": "إربد"
+        },
+        {
+          "name_en": "Zarqa",
+          "name_ar": "الزرقاء"
+        },
+        {
+          "name_en": "Mafraq",
+          "name_ar": "المفرق"
+        },
+        {
+          "name_en": "Balqa",
+          "name_ar": "البلقاء"
+        },
+        {
+          "name_en": "Jerash",
+          "name_ar": "جرش"
+        },
+        {
+          "name_en": "Ajloun",
+          "name_ar": "عجلون"
+        },
+        {
+          "name_en": "Karak",
+          "name_ar": "الكرك"
+        },
+        {
+          "name_en": "Tafilah",
+          "name_ar": "الطفيلة"
+        },
+        {
+          "name_en": "Ma'an",
+          "name_ar": "معان"
+        },
+        {
+          "name_en": "Aqaba",
+          "name_ar": "العقبة"
+        },
+        {
+          "name_en": "Madaba",
+          "name_ar": "مادبا"
+        }
+      ]
+    },
+    {
+      "iso2": "KW",
+      "name_en": "Kuwait",
+      "name_ar": "الكويت",
+      "states": [
+        {
+          "name_en": "Al Asimah",
+          "name_ar": "العاصمة"
+        },
+        {
+          "name_en": "Hawalli",
+          "name_ar": "حولي"
+        },
+        {
+          "name_en": "Farwaniya",
+          "name_ar": "الفروانية"
+        },
+        {
+          "name_en": "Mubarak Al-Kabeer",
+          "name_ar": "مبارك الكبير"
+        },
+        {
+          "name_en": "Ahmadi",
+          "name_ar": "الأحمدي"
+        },
+        {
+          "name_en": "Jahra",
+          "name_ar": "الجهراء"
+        }
+      ]
+    },
+    {
+      "iso2": "LB",
+      "name_en": "Lebanon",
+      "name_ar": "لبنان",
+      "states": [
+        {
+          "name_en": "Beirut",
+          "name_ar": "بيروت"
+        },
+        {
+          "name_en": "Mount Lebanon",
+          "name_ar": "جبل لبنان"
+        },
+        {
+          "name_en": "North",
+          "name_ar": "الشمال"
+        },
+        {
+          "name_en": "Bekaa",
+          "name_ar": "البقاع"
+        },
+        {
+          "name_en": "South",
+          "name_ar": "الجنوب"
+        },
+        {
+          "name_en": "Nabatieh",
+          "name_ar": "النبطية"
+        }
+      ]
+    },
+    {
+      "iso2": "LY",
+      "name_en": "Libya",
+      "name_ar": "ليبيا",
+      "states": [
+        {
+          "name_en": "Tripoli",
+          "name_ar": "طرابلس"
+        },
+        {
+          "name_en": "Benghazi",
+          "name_ar": "بنغازي"
+        },
+        {
+          "name_en": "Misrata",
+          "name_ar": "مصراتة"
+        },
+        {
+          "name_en": "Zawiya",
+          "name_ar": "الزاوية"
+        },
+        {
+          "name_en": "Sabha",
+          "name_ar": "سبها"
+        },
+        {
+          "name_en": "Derna",
+          "name_ar": "درنة"
+        },
+        {
+          "name_en": "Sirte",
+          "name_ar": "سرت"
+        },
+        {
+          "name_en": "Gharyan",
+          "name_ar": "غريان"
+        },
+        {
+          "name_en": "Murzuq",
+          "name_ar": "مرزق"
+        },
+        {
+          "name_en": "Al Jabal al Gharbi",
+          "name_ar": "الجبل الغربي"
+        },
+        {
+          "name_en": "Al Jufrah",
+          "name_ar": "الجفرة"
+        },
+        {
+          "name_en": "Al Wahat",
+          "name_ar": "الواحات"
+        },
+        {
+          "name_en": "Al Butnan",
+          "name_ar": "البطنان"
+        },
+        {
+          "name_en": "Nalut",
+          "name_ar": "نالوت"
+        },
+        {
+          "name_en": "Al Marj",
+          "name_ar": "المرج"
+        },
+        {
+          "name_en": "Al Kufra",
+          "name_ar": "الكفرة"
+        },
+        {
+          "name_en": "Wadi al Shatii",
+          "name_ar": "وادي الشاطئ"
+        },
+        {
+          "name_en": "Al Qubbah",
+          "name_ar": "القبة"
+        },
+        {
+          "name_en": "Al Bayda",
+          "name_ar": "البيضاء"
+        },
+        {
+          "name_en": "Jabal al Akhdar",
+          "name_ar": "الجبل الأخضر"
+        },
+        {
+          "name_en": "Ghat",
+          "name_ar": "غات"
+        },
+        {
+          "name_en": "Al Murgub",
+          "name_ar": "المرقب"
+        }
+      ]
+    },
+    {
+      "iso2": "MR",
+      "name_en": "Mauritania",
+      "name_ar": "موريتانيا",
+      "states": [
+        {
+          "name_en": "Adrar",
+          "name_ar": "آدرار"
+        },
+        {
+          "name_en": "Assaba",
+          "name_ar": "العصابة"
+        },
+        {
+          "name_en": "Brakna",
+          "name_ar": "براكنة"
+        },
+        {
+          "name_en": "Dakhlet Nouadhibou",
+          "name_ar": "داخلت نواذيبو"
+        },
+        {
+          "name_en": "Gorgol",
+          "name_ar": "كوركول"
+        },
+        {
+          "name_en": "Guidimaka",
+          "name_ar": "غيديماغا"
+        },
+        {
+          "name_en": "Hodh Ech Chargui",
+          "name_ar": "الحوض الشرقي"
+        },
+        {
+          "name_en": "Hodh El Gharbi",
+          "name_ar": "الحوض الغربي"
+        },
+        {
+          "name_en": "Inchiri",
+          "name_ar": "إينشيري"
+        },
+        {
+          "name_en": "Nouakchott",
+          "name_ar": "نواكشوط"
+        },
+        {
+          "name_en": "Tagant",
+          "name_ar": "تكانت"
+        },
+        {
+          "name_en": "Tiris Zemmour",
+          "name_ar": "تيرس زمور"
+        },
+        {
+          "name_en": "Trarza",
+          "name_ar": "ترارزة"
+        }
+      ]
+    },
+    {
+      "iso2": "MA",
+      "name_en": "Morocco",
+      "name_ar": "المغرب",
+      "states": [
+        {
+          "name_en": "Tanger-Tetouan-Al Hoceima",
+          "name_ar": "طنجة تطوان الحسيمة"
+        },
+        {
+          "name_en": "Oriental",
+          "name_ar": "الشرق"
+        },
+        {
+          "name_en": "Fes-Meknes",
+          "name_ar": "فاس مكناس"
+        },
+        {
+          "name_en": "Rabat-Sale-Kenitra",
+          "name_ar": "الرباط سلا القنيطرة"
+        },
+        {
+          "name_en": "Beni Mellal-Khenifra",
+          "name_ar": "بني ملال خنيفرة"
+        },
+        {
+          "name_en": "Casablanca-Settat",
+          "name_ar": "الدار البيضاء سطات"
+        },
+        {
+          "name_en": "Marrakesh-Safi",
+          "name_ar": "مراكش آسفي"
+        },
+        {
+          "name_en": "Draa-Tafilalet",
+          "name_ar": "درعة تافيلالت"
+        },
+        {
+          "name_en": "Souss-Massa",
+          "name_ar": "سوس ماسة"
+        },
+        {
+          "name_en": "Guelmim-Oued Noun",
+          "name_ar": "كلميم واد نون"
+        },
+        {
+          "name_en": "Laayoune-Sakia El Hamra",
+          "name_ar": "العيون الساقية الحمراء"
+        },
+        {
+          "name_en": "Dakhla-Oued Ed-Dahab",
+          "name_ar": "الداخلة وادي الذهب"
+        }
+      ]
+    },
+    {
+      "iso2": "OM",
+      "name_en": "Oman",
+      "name_ar": "عمان",
+      "states": [
+        {
+          "name_en": "Muscat",
+          "name_ar": "مسقط"
+        },
+        {
+          "name_en": "Dhofar",
+          "name_ar": "ظفار"
+        },
+        {
+          "name_en": "Musandam",
+          "name_ar": "مسندم"
+        },
+        {
+          "name_en": "Al Buraimi",
+          "name_ar": "البريمي"
+        },
+        {
+          "name_en": "Al Batinah North",
+          "name_ar": "الباطنة شمال"
+        },
+        {
+          "name_en": "Al Batinah South",
+          "name_ar": "الباطنة جنوب"
+        },
+        {
+          "name_en": "Al Dakhiliyah",
+          "name_ar": "الداخلية"
+        },
+        {
+          "name_en": "Al Dhahirah",
+          "name_ar": "الظاهرة"
+        },
+        {
+          "name_en": "Al Sharqiyah North",
+          "name_ar": "الشرقية شمال"
+        },
+        {
+          "name_en": "Al Sharqiyah South",
+          "name_ar": "الشرقية جنوب"
+        },
+        {
+          "name_en": "Al Wusta",
+          "name_ar": "الوسطى"
+        }
+      ]
+    },
+    {
+      "iso2": "PS",
+      "name_en": "Palestine",
+      "name_ar": "فلسطين",
+      "states": [
+        {
+          "name_en": "Jenin",
+          "name_ar": "جنين"
+        },
+        {
+          "name_en": "Tubas",
+          "name_ar": "طوباس"
+        },
+        {
+          "name_en": "Tulkarm",
+          "name_ar": "طولكرم"
+        },
+        {
+          "name_en": "Nablus",
+          "name_ar": "نابلس"
+        },
+        {
+          "name_en": "Qalqilya",
+          "name_ar": "قلقيلية"
+        },
+        {
+          "name_en": "Salfit",
+          "name_ar": "سلفيت"
+        },
+        {
+          "name_en": "Ramallah and Al-Bireh",
+          "name_ar": "رام الله والبيرة"
+        },
+        {
+          "name_en": "Jericho",
+          "name_ar": "أريحا"
+        },
+        {
+          "name_en": "Jerusalem",
+          "name_ar": "القدس"
+        },
+        {
+          "name_en": "Bethlehem",
+          "name_ar": "بيت لحم"
+        },
+        {
+          "name_en": "Hebron",
+          "name_ar": "الخليل"
+        },
+        {
+          "name_en": "North Gaza",
+          "name_ar": "شمال غزة"
+        },
+        {
+          "name_en": "Gaza",
+          "name_ar": "غزة"
+        },
+        {
+          "name_en": "Deir al-Balah",
+          "name_ar": "دير البلح"
+        },
+        {
+          "name_en": "Khan Yunis",
+          "name_ar": "خان يونس"
+        },
+        {
+          "name_en": "Rafah",
+          "name_ar": "رفح"
+        }
+      ]
+    },
+    {
+      "iso2": "QA",
+      "name_en": "Qatar",
+      "name_ar": "قطر",
+      "states": [
+        {
+          "name_en": "Doha",
+          "name_ar": "الدوحة"
+        },
+        {
+          "name_en": "Al Daayen",
+          "name_ar": "الضعاين"
+        },
+        {
+          "name_en": "Al Khor",
+          "name_ar": "الخور"
+        },
+        {
+          "name_en": "Al Wakrah",
+          "name_ar": "الوكرة"
+        },
+        {
+          "name_en": "Al Rayyan",
+          "name_ar": "الريان"
+        },
+        {
+          "name_en": "Al Shamal",
+          "name_ar": "الشمال"
+        },
+        {
+          "name_en": "Umm Salal",
+          "name_ar": "أم صلال"
+        },
+        {
+          "name_en": "Al Shahaniya",
+          "name_ar": "الشحانية"
+        }
+      ]
+    },
+    {
+      "iso2": "SA",
+      "name_en": "Saudi Arabia",
+      "name_ar": "السعودية",
+      "states": [
+        {
+          "name_en": "Riyadh",
+          "name_ar": "الرياض"
+        },
+        {
+          "name_en": "Makkah",
+          "name_ar": "مكة المكرمة"
+        },
+        {
+          "name_en": "Madinah",
+          "name_ar": "المدينة المنورة"
+        },
+        {
+          "name_en": "Qassim",
+          "name_ar": "القصيم"
+        },
+        {
+          "name_en": "Eastern Province",
+          "name_ar": "الشرقية"
+        },
+        {
+          "name_en": "Asir",
+          "name_ar": "عسير"
+        },
+        {
+          "name_en": "Tabuk",
+          "name_ar": "تبوك"
+        },
+        {
+          "name_en": "Hail",
+          "name_ar": "حائل"
+        },
+        {
+          "name_en": "Northern Borders",
+          "name_ar": "الحدود الشمالية"
+        },
+        {
+          "name_en": "Jazan",
+          "name_ar": "جازان"
+        },
+        {
+          "name_en": "Najran",
+          "name_ar": "نجران"
+        },
+        {
+          "name_en": "Al Bahah",
+          "name_ar": "الباحة"
+        },
+        {
+          "name_en": "Al Jawf",
+          "name_ar": "الجوف"
+        }
+      ]
+    },
+    {
+      "iso2": "SO",
+      "name_en": "Somalia",
+      "name_ar": "الصومال",
+      "states": [
+        {
+          "name_en": "Awdal",
+          "name_ar": "أودال"
+        },
+        {
+          "name_en": "Bakool",
+          "name_ar": "باكول"
+        },
+        {
+          "name_en": "Banaadir",
+          "name_ar": "بنادر"
+        },
+        {
+          "name_en": "Bari",
+          "name_ar": "باري"
+        },
+        {
+          "name_en": "Bay",
+          "name_ar": "باي"
+        },
+        {
+          "name_en": "Galguduud",
+          "name_ar": "جلجدود"
+        },
+        {
+          "name_en": "Gedo",
+          "name_ar": "جدو"
+        },
+        {
+          "name_en": "Hiran",
+          "name_ar": "هران"
+        },
+        {
+          "name_en": "Middle Juba",
+          "name_ar": "جوبا الوسطى"
+        },
+        {
+          "name_en": "Lower Juba",
+          "name_ar": "جوبا السفلى"
+        },
+        {
+          "name_en": "Mudug",
+          "name_ar": "مدق"
+        },
+        {
+          "name_en": "Nugal",
+          "name_ar": "نوجال"
+        },
+        {
+          "name_en": "Sanaag",
+          "name_ar": "سناج"
+        },
+        {
+          "name_en": "Middle Shabelle",
+          "name_ar": "شبيلي الوسطى"
+        },
+        {
+          "name_en": "Lower Shabelle",
+          "name_ar": "شبيلي السفلى"
+        },
+        {
+          "name_en": "Sool",
+          "name_ar": "سول"
+        },
+        {
+          "name_en": "Togdheer",
+          "name_ar": "توغدير"
+        },
+        {
+          "name_en": "Woqooyi Galbeed",
+          "name_ar": "وقويي جالبيد"
+        }
+      ]
+    },
+    {
+      "iso2": "SD",
+      "name_en": "Sudan",
+      "name_ar": "السودان",
+      "states": [
+        {
+          "name_en": "Khartoum",
+          "name_ar": "الخرطوم"
+        },
+        {
+          "name_en": "North Kordofan",
+          "name_ar": "شمال كردفان"
+        },
+        {
+          "name_en": "South Kordofan",
+          "name_ar": "جنوب كردفان"
+        },
+        {
+          "name_en": "West Kordofan",
+          "name_ar": "غرب كردفان"
+        },
+        {
+          "name_en": "Kassala",
+          "name_ar": "كسلا"
+        },
+        {
+          "name_en": "Al Qadarif",
+          "name_ar": "القضارف"
+        },
+        {
+          "name_en": "Blue Nile",
+          "name_ar": "النيل الأزرق"
+        },
+        {
+          "name_en": "White Nile",
+          "name_ar": "النيل الأبيض"
+        },
+        {
+          "name_en": "Northern",
+          "name_ar": "الشمالية"
+        },
+        {
+          "name_en": "River Nile",
+          "name_ar": "نهر النيل"
+        },
+        {
+          "name_en": "Red Sea",
+          "name_ar": "البحر الأحمر"
+        },
+        {
+          "name_en": "Al Jazirah",
+          "name_ar": "الجزيرة"
+        },
+        {
+          "name_en": "Sennar",
+          "name_ar": "سنار"
+        },
+        {
+          "name_en": "East Darfur",
+          "name_ar": "شرق دارفور"
+        },
+        {
+          "name_en": "North Darfur",
+          "name_ar": "شمال دارفور"
+        },
+        {
+          "name_en": "South Darfur",
+          "name_ar": "جنوب دارفور"
+        },
+        {
+          "name_en": "Central Darfur",
+          "name_ar": "وسط دارفور"
+        },
+        {
+          "name_en": "West Darfur",
+          "name_ar": "غرب دارفور"
+        }
+      ]
+    },
+    {
+      "iso2": "SY",
+      "name_en": "Syria",
+      "name_ar": "سوريا",
+      "states": [
+        {
+          "name_en": "Damascus",
+          "name_ar": "دمشق"
+        },
+        {
+          "name_en": "Rif Dimashq",
+          "name_ar": "ريف دمشق"
+        },
+        {
+          "name_en": "Quneitra",
+          "name_ar": "القنيطرة"
+        },
+        {
+          "name_en": "Daraa",
+          "name_ar": "درعا"
+        },
+        {
+          "name_en": "As-Suwayda",
+          "name_ar": "السويداء"
+        },
+        {
+          "name_en": "Homs",
+          "name_ar": "حمص"
+        },
+        {
+          "name_en": "Tartus",
+          "name_ar": "طرطوس"
+        },
+        {
+          "name_en": "Latakia",
+          "name_ar": "اللاذقية"
+        },
+        {
+          "name_en": "Hama",
+          "name_ar": "حماة"
+        },
+        {
+          "name_en": "Idlib",
+          "name_ar": "إدلب"
+        },
+        {
+          "name_en": "Aleppo",
+          "name_ar": "حلب"
+        },
+        {
+          "name_en": "Raqqa",
+          "name_ar": "الرقة"
+        },
+        {
+          "name_en": "Deir ez-Zor",
+          "name_ar": "دير الزور"
+        },
+        {
+          "name_en": "Al-Hasakah",
+          "name_ar": "الحسكة"
+        }
+      ]
+    },
+    {
+      "iso2": "TN",
+      "name_en": "Tunisia",
+      "name_ar": "تونس",
+      "states": [
+        {
+          "name_en": "Tunis",
+          "name_ar": "تونس"
+        },
+        {
+          "name_en": "Ariana",
+          "name_ar": "أريانة"
+        },
+        {
+          "name_en": "Ben Arous",
+          "name_ar": "بن عروس"
+        },
+        {
+          "name_en": "Manouba",
+          "name_ar": "منوبة"
+        },
+        {
+          "name_en": "Nabeul",
+          "name_ar": "نابل"
+        },
+        {
+          "name_en": "Zaghouan",
+          "name_ar": "زغوان"
+        },
+        {
+          "name_en": "Bizerte",
+          "name_ar": "بنزرت"
+        },
+        {
+          "name_en": "Béja",
+          "name_ar": "باجة"
+        },
+        {
+          "name_en": "Jendouba",
+          "name_ar": "جندوبة"
+        },
+        {
+          "name_en": "Kef",
+          "name_ar": "الكاف"
+        },
+        {
+          "name_en": "Siliana",
+          "name_ar": "سليانة"
+        },
+        {
+          "name_en": "Sousse",
+          "name_ar": "سوسة"
+        },
+        {
+          "name_en": "Monastir",
+          "name_ar": "المنستير"
+        },
+        {
+          "name_en": "Mahdia",
+          "name_ar": "المهدية"
+        },
+        {
+          "name_en": "Sfax",
+          "name_ar": "صفاقس"
+        },
+        {
+          "name_en": "Kairouan",
+          "name_ar": "القيروان"
+        },
+        {
+          "name_en": "Kasserine",
+          "name_ar": "القصرين"
+        },
+        {
+          "name_en": "Sidi Bouzid",
+          "name_ar": "سيدي بوزيد"
+        },
+        {
+          "name_en": "Gabès",
+          "name_ar": "قابس"
+        },
+        {
+          "name_en": "Medenine",
+          "name_ar": "مدنين"
+        },
+        {
+          "name_en": "Tataouine",
+          "name_ar": "تطاوين"
+        },
+        {
+          "name_en": "Gafsa",
+          "name_ar": "قفصة"
+        },
+        {
+          "name_en": "Tozeur",
+          "name_ar": "توزر"
+        },
+        {
+          "name_en": "Kebili",
+          "name_ar": "قبلي"
+        }
+      ]
+    },
+    {
+      "iso2": "AE",
+      "name_en": "United Arab Emirates",
+      "name_ar": "الإمارات العربية المتحدة",
+      "states": [
+        {
+          "name_en": "Abu Dhabi",
+          "name_ar": "أبو ظبي"
+        },
+        {
+          "name_en": "Dubai",
+          "name_ar": "دبي"
+        },
+        {
+          "name_en": "Sharjah",
+          "name_ar": "الشارقة"
+        },
+        {
+          "name_en": "Ajman",
+          "name_ar": "عجمان"
+        },
+        {
+          "name_en": "Umm Al Quwain",
+          "name_ar": "أم القيوين"
+        },
+        {
+          "name_en": "Ras Al Khaimah",
+          "name_ar": "رأس الخيمة"
+        },
+        {
+          "name_en": "Fujairah",
+          "name_ar": "الفجيرة"
+        }
+      ]
+    },
+    {
+      "iso2": "YE",
+      "name_en": "Yemen",
+      "name_ar": "اليمن",
+      "states": [
+        {
+          "name_en": "Aden",
+          "name_ar": "عدن"
+        },
+        {
+          "name_en": "Amran",
+          "name_ar": "عمران"
+        },
+        {
+          "name_en": "Abyan",
+          "name_ar": "أبين"
+        },
+        {
+          "name_en": "Al Mahwit",
+          "name_ar": "المحويت"
+        },
+        {
+          "name_en": "Al Bayda",
+          "name_ar": "البيضاء"
+        },
+        {
+          "name_en": "Al Dhalee",
+          "name_ar": "الضالع"
+        },
+        {
+          "name_en": "Al Hudaydah",
+          "name_ar": "الحديدة"
+        },
+        {
+          "name_en": "Al Jawf",
+          "name_ar": "الجوف"
+        },
+        {
+          "name_en": "Al Mahrah",
+          "name_ar": "المهرة"
+        },
+        {
+          "name_en": "Dhamar",
+          "name_ar": "ذمار"
+        },
+        {
+          "name_en": "Hadhramaut",
+          "name_ar": "حضرموت"
+        },
+        {
+          "name_en": "Hajjah",
+          "name_ar": "حجة"
+        },
+        {
+          "name_en": "Ibb",
+          "name_ar": "إب"
+        },
+        {
+          "name_en": "Lahij",
+          "name_ar": "لحج"
+        },
+        {
+          "name_en": "Ma'rib",
+          "name_ar": "مأرب"
+        },
+        {
+          "name_en": "Raymah",
+          "name_ar": "ريمة"
+        },
+        {
+          "name_en": "Saada",
+          "name_ar": "صعدة"
+        },
+        {
+          "name_en": "Sana'a",
+          "name_ar": "صنعاء"
+        },
+        {
+          "name_en": "Taiz",
+          "name_ar": "تعز"
+        },
+        {
+          "name_en": "Socotra",
+          "name_ar": "سقطرى"
+        },
+        {
+          "name_en": "Shabwah",
+          "name_ar": "شبوة"
+        }
+      ]
+    },
+    {
+      "iso2": "AL",
+      "name_en": "Albania",
+      "name_ar": "ألبانيا",
+      "states": [
+        {
+          "name_en": "Berat",
+          "name_ar": "بيرات"
+        },
+        {
+          "name_en": "Dibër",
+          "name_ar": "ديبر"
+        },
+        {
+          "name_en": "Durrës",
+          "name_ar": "دوريس"
+        },
+        {
+          "name_en": "Elbasan",
+          "name_ar": "إلباسان"
+        },
+        {
+          "name_en": "Fier",
+          "name_ar": "فيير"
+        },
+        {
+          "name_en": "Gjirokastër",
+          "name_ar": "جيروكاستر"
+        },
+        {
+          "name_en": "Korçë",
+          "name_ar": "كورتشو"
+        },
+        {
+          "name_en": "Kukës",
+          "name_ar": "كوكيس"
+        },
+        {
+          "name_en": "Lezhë",
+          "name_ar": "ليزه"
+        },
+        {
+          "name_en": "Shkodër",
+          "name_ar": "شكودر"
+        },
+        {
+          "name_en": "Tirana",
+          "name_ar": "تيرانا"
+        },
+        {
+          "name_en": "Vlorë",
+          "name_ar": "فلوره"
+        }
+      ]
+    },
+    {
+      "iso2": "AT",
+      "name_en": "Austria",
+      "name_ar": "النمسا",
+      "states": [
+        {
+          "name_en": "Burgenland",
+          "name_ar": "بورغنلاند"
+        },
+        {
+          "name_en": "Carinthia",
+          "name_ar": "كارينثيا"
+        },
+        {
+          "name_en": "Lower Austria",
+          "name_ar": "النمسا السفلى"
+        },
+        {
+          "name_en": "Upper Austria",
+          "name_ar": "النمسا العليا"
+        },
+        {
+          "name_en": "Salzburg",
+          "name_ar": "سالزبورغ"
+        },
+        {
+          "name_en": "Styria",
+          "name_ar": "ستيريا"
+        },
+        {
+          "name_en": "Tyrol",
+          "name_ar": "تيرول"
+        },
+        {
+          "name_en": "Vorarlberg",
+          "name_ar": "فورارلبرغ"
+        },
+        {
+          "name_en": "Vienna",
+          "name_ar": "فيينا"
+        }
+      ]
+    },
+    {
+      "iso2": "BE",
+      "name_en": "Belgium",
+      "name_ar": "بلجيكا",
+      "states": [
+        {
+          "name_en": "Brussels-Capital",
+          "name_ar": "بروكسل العاصمة"
+        },
+        {
+          "name_en": "Flanders",
+          "name_ar": "فلاندرز"
+        },
+        {
+          "name_en": "Wallonia",
+          "name_ar": "والونيا"
+        }
+      ]
+    },
+    {
+      "iso2": "BA",
+      "name_en": "Bosnia and Herzegovina",
+      "name_ar": "البوسنة والهرسك",
+      "states": [
+        {
+          "name_en": "Federation of Bosnia and Herzegovina",
+          "name_ar": "اتحاد البوسنة والهرسك"
+        },
+        {
+          "name_en": "Republika Srpska",
+          "name_ar": "جمهورية صرب البوسنة"
+        },
+        {
+          "name_en": "Brčko District",
+          "name_ar": "منطقة برتشكو"
+        }
+      ]
+    },
+    {
+      "iso2": "BG",
+      "name_en": "Bulgaria",
+      "name_ar": "بلغاريا",
+      "states": [
+        {
+          "name_en": "Blagoevgrad",
+          "name_ar": "بلاغويفغراد"
+        },
+        {
+          "name_en": "Burgas",
+          "name_ar": "بورغاس"
+        },
+        {
+          "name_en": "Dobrich",
+          "name_ar": "دوبريتش"
+        },
+        {
+          "name_en": "Gabrovo",
+          "name_ar": "غابروفو"
+        },
+        {
+          "name_en": "Haskovo",
+          "name_ar": "خاسكوفو"
+        },
+        {
+          "name_en": "Kardzhali",
+          "name_ar": "كاردجالي"
+        },
+        {
+          "name_en": "Kyustendil",
+          "name_ar": "كيوستينديل"
+        },
+        {
+          "name_en": "Lovech",
+          "name_ar": "لوفتش"
+        },
+        {
+          "name_en": "Montana",
+          "name_ar": "مونتانا"
+        },
+        {
+          "name_en": "Pazardzhik",
+          "name_ar": "بازارجيك"
+        },
+        {
+          "name_en": "Pernik",
+          "name_ar": "بيرنيك"
+        },
+        {
+          "name_en": "Pleven",
+          "name_ar": "بلفن"
+        },
+        {
+          "name_en": "Plovdiv",
+          "name_ar": "بلوفديف"
+        },
+        {
+          "name_en": "Razgrad",
+          "name_ar": "رازغراد"
+        },
+        {
+          "name_en": "Ruse",
+          "name_ar": "روسيه"
+        },
+        {
+          "name_en": "Shumen",
+          "name_ar": "شومن"
+        },
+        {
+          "name_en": "Silistra",
+          "name_ar": "سيليسترا"
+        },
+        {
+          "name_en": "Sliven",
+          "name_ar": "سليفن"
+        },
+        {
+          "name_en": "Smolyan",
+          "name_ar": "سموليان"
+        },
+        {
+          "name_en": "Sofia City",
+          "name_ar": "مدينة صوفيا"
+        },
+        {
+          "name_en": "Sofia Province",
+          "name_ar": "مقاطعة صوفيا"
+        },
+        {
+          "name_en": "Stara Zagora",
+          "name_ar": "ستارا زاغورا"
+        },
+        {
+          "name_en": "Targovishte",
+          "name_ar": "تارغوفيشته"
+        },
+        {
+          "name_en": "Varna",
+          "name_ar": "فارنا"
+        },
+        {
+          "name_en": "Veliko Tarnovo",
+          "name_ar": "فليكو تارنوفو"
+        },
+        {
+          "name_en": "Vidin",
+          "name_ar": "فيدين"
+        },
+        {
+          "name_en": "Vratsa",
+          "name_ar": "فراتسا"
+        },
+        {
+          "name_en": "Yambol",
+          "name_ar": "يامبول"
+        }
+      ]
+    },
+    {
+      "iso2": "HR",
+      "name_en": "Croatia",
+      "name_ar": "كرواتيا",
+      "states": [
+        {
+          "name_en": "Zagreb",
+          "name_ar": "زغرب"
+        },
+        {
+          "name_en": "Krapina-Zagorje",
+          "name_ar": "كرابينا زاغوريه"
+        },
+        {
+          "name_en": "Sisak-Moslavina",
+          "name_ar": "سيساك-موسلافينا"
+        },
+        {
+          "name_en": "Karlovac",
+          "name_ar": "كارلوفاتش"
+        },
+        {
+          "name_en": "Varaždin",
+          "name_ar": "فاراجدين"
+        },
+        {
+          "name_en": "Koprivnica-Križevci",
+          "name_ar": "كوبريفنيكا-كريزفتسي"
+        },
+        {
+          "name_en": "Bjelovar-Bilogora",
+          "name_ar": "بيلوفار-بيلوغورا"
+        },
+        {
+          "name_en": "Primorje-Gorski Kotar",
+          "name_ar": "بريموريه-غورسكي كوتار"
+        },
+        {
+          "name_en": "Lika-Senj",
+          "name_ar": "ليكا-سينج"
+        },
+        {
+          "name_en": "Virovitica-Podravina",
+          "name_ar": "فيروفيتيكا-بودرافينا"
+        },
+        {
+          "name_en": "Požega-Slavonia",
+          "name_ar": "بوجيغا-سلافونيا"
+        },
+        {
+          "name_en": "Brod-Posavina",
+          "name_ar": "برود-بوسافينا"
+        },
+        {
+          "name_en": "Zadar",
+          "name_ar": "زادار"
+        },
+        {
+          "name_en": "Osijek-Baranja",
+          "name_ar": "أوسييك-بارانيا"
+        },
+        {
+          "name_en": "Šibenik-Knin",
+          "name_ar": "شيبينيك-كنين"
+        },
+        {
+          "name_en": "Split-Dalmatia",
+          "name_ar": "سبليت-دالماتيا"
+        },
+        {
+          "name_en": "Istria",
+          "name_ar": "إستريا"
+        },
+        {
+          "name_en": "Dubrovnik-Neretva",
+          "name_ar": "دوبروفنيك-نيريتفا"
+        },
+        {
+          "name_en": "Međimurje",
+          "name_ar": "ميديموريه"
+        },
+        {
+          "name_en": "Zagreb County",
+          "name_ar": "مقاطعة زغرب"
+        }
+      ]
+    },
+    {
+      "iso2": "CZ",
+      "name_en": "Czech Republic",
+      "name_ar": "التشيك",
+      "states": [
+        {
+          "name_en": "Prague",
+          "name_ar": "براغ"
+        },
+        {
+          "name_en": "Central Bohemian",
+          "name_ar": "بوهيميا الوسطى"
+        },
+        {
+          "name_en": "South Bohemian",
+          "name_ar": "بوهيميا الجنوبية"
+        },
+        {
+          "name_en": "Plzeň",
+          "name_ar": "بلزن"
+        },
+        {
+          "name_en": "Karlovy Vary",
+          "name_ar": "كارلوفي فاري"
+        },
+        {
+          "name_en": "Ústí nad Labem",
+          "name_ar": "أوستي ناد لابم"
+        },
+        {
+          "name_en": "Liberec",
+          "name_ar": "ليبيريتس"
+        },
+        {
+          "name_en": "Hradec Králové",
+          "name_ar": "هرادتس كرالوفه"
+        },
+        {
+          "name_en": "Pardubice",
+          "name_ar": "باردوبيتسه"
+        },
+        {
+          "name_en": "Vysočina",
+          "name_ar": "فيسوتشينا"
+        },
+        {
+          "name_en": "South Moravian",
+          "name_ar": "مورافيا الجنوبية"
+        },
+        {
+          "name_en": "Olomouc",
+          "name_ar": "أولوموتس"
+        },
+        {
+          "name_en": "Zlín",
+          "name_ar": "زلين"
+        },
+        {
+          "name_en": "Moravian-Silesian",
+          "name_ar": "مورافيا-سيليزيا"
+        }
+      ]
+    },
+    {
+      "iso2": "DK",
+      "name_en": "Denmark",
+      "name_ar": "الدنمارك",
+      "states": [
+        {
+          "name_en": "Capital Region",
+          "name_ar": "منطقة العاصمة"
+        },
+        {
+          "name_en": "Central Jutland",
+          "name_ar": "وسط يوتلاند"
+        },
+        {
+          "name_en": "North Jutland",
+          "name_ar": "شمال يوتلاند"
+        },
+        {
+          "name_en": "Zealand",
+          "name_ar": "زيلاند"
+        },
+        {
+          "name_en": "South Denmark",
+          "name_ar": "جنوب الدنمارك"
+        }
+      ]
+    },
+    {
+      "iso2": "EE",
+      "name_en": "Estonia",
+      "name_ar": "إستونيا",
+      "states": [
+        {
+          "name_en": "Harju",
+          "name_ar": "هارجو"
+        },
+        {
+          "name_en": "Hiiu",
+          "name_ar": "هيو"
+        },
+        {
+          "name_en": "Ida-Viru",
+          "name_ar": "إيدا فيرو"
+        },
+        {
+          "name_en": "Järva",
+          "name_ar": "يارفا"
+        },
+        {
+          "name_en": "Jõgeva",
+          "name_ar": "يوجيفا"
+        },
+        {
+          "name_en": "Lääne",
+          "name_ar": "لاني"
+        },
+        {
+          "name_en": "Lääne-Viru",
+          "name_ar": "لاني فيرو"
+        },
+        {
+          "name_en": "Pärnu",
+          "name_ar": "بارنو"
+        },
+        {
+          "name_en": "Põlva",
+          "name_ar": "بولفا"
+        },
+        {
+          "name_en": "Rapla",
+          "name_ar": "رابلا"
+        },
+        {
+          "name_en": "Saare",
+          "name_ar": "ساري"
+        },
+        {
+          "name_en": "Tartu",
+          "name_ar": "تارتو"
+        },
+        {
+          "name_en": "Valga",
+          "name_ar": "فالغا"
+        },
+        {
+          "name_en": "Viljandi",
+          "name_ar": "فيلياندي"
+        },
+        {
+          "name_en": "Võru",
+          "name_ar": "فورو"
+        }
+      ]
+    },
+    {
+      "iso2": "FI",
+      "name_en": "Finland",
+      "name_ar": "فنلندا",
+      "states": [
+        {
+          "name_en": "Åland",
+          "name_ar": "جزر أولاند"
+        },
+        {
+          "name_en": "South Karelia",
+          "name_ar": "كارليا الجنوبية"
+        },
+        {
+          "name_en": "South Ostrobothnia",
+          "name_ar": "أوستروبوتنيا الجنوبية"
+        },
+        {
+          "name_en": "South Savo",
+          "name_ar": "سافو الجنوبية"
+        },
+        {
+          "name_en": "Kainuu",
+          "name_ar": "كاينو"
+        },
+        {
+          "name_en": "Kanta-Häme",
+          "name_ar": "كانتا هامي"
+        },
+        {
+          "name_en": "Central Ostrobothnia",
+          "name_ar": "أوستروبوتنيا الوسطى"
+        },
+        {
+          "name_en": "Central Finland",
+          "name_ar": "فنلندا الوسطى"
+        },
+        {
+          "name_en": "Kymenlaakso",
+          "name_ar": "كيمينلاكسو"
+        },
+        {
+          "name_en": "Lapland",
+          "name_ar": "لابي"
+        },
+        {
+          "name_en": "Pirkanmaa",
+          "name_ar": "بيركانما"
+        },
+        {
+          "name_en": "Ostrobothnia",
+          "name_ar": "أوستروبوتنيا"
+        },
+        {
+          "name_en": "North Karelia",
+          "name_ar": "كارليا الشمالية"
+        },
+        {
+          "name_en": "North Ostrobothnia",
+          "name_ar": "أوستروبوتنيا الشمالية"
+        },
+        {
+          "name_en": "North Savo",
+          "name_ar": "سافو الشمالية"
+        },
+        {
+          "name_en": "Päijät-Häme",
+          "name_ar": "بايجات هامي"
+        },
+        {
+          "name_en": "Satakunta",
+          "name_ar": "ساتاكونتا"
+        },
+        {
+          "name_en": "Uusimaa",
+          "name_ar": "أوسيما"
+        },
+        {
+          "name_en": "Varsinais-Suomi",
+          "name_ar": "فارسينايس سوومي"
+        }
+      ]
+    },
+    {
+      "iso2": "FR",
+      "name_en": "France",
+      "name_ar": "فرنسا",
+      "states": [
+        {
+          "name_en": "Auvergne-Rhône-Alpes",
+          "name_ar": "أوفيرن-رون-ألب"
+        },
+        {
+          "name_en": "Bourgogne-Franche-Comté",
+          "name_ar": "بورغوني-فرانش-كونتيه"
+        },
+        {
+          "name_en": "Brittany",
+          "name_ar": "بريتاني"
+        },
+        {
+          "name_en": "Centre-Val de Loire",
+          "name_ar": "سانتر-فال دو لوار"
+        },
+        {
+          "name_en": "Corsica",
+          "name_ar": "كورسيكا"
+        },
+        {
+          "name_en": "Grand Est",
+          "name_ar": "غراند إيست"
+        },
+        {
+          "name_en": "Hauts-de-France",
+          "name_ar": "أو دو فرانس"
+        },
+        {
+          "name_en": "Île-de-France",
+          "name_ar": "إيل دو فرانس"
+        },
+        {
+          "name_en": "Normandy",
+          "name_ar": "نورماندي"
+        },
+        {
+          "name_en": "Nouvelle-Aquitaine",
+          "name_ar": "نوفيل-أكيتين"
+        },
+        {
+          "name_en": "Occitanie",
+          "name_ar": "أوكسيتاني"
+        },
+        {
+          "name_en": "Pays de la Loire",
+          "name_ar": "بايي دو لا لوار"
+        },
+        {
+          "name_en": "Provence-Alpes-Côte d'Azur",
+          "name_ar": "بروفانس-ألب-كوت دازور"
+        }
+      ]
+    },
+    {
+      "iso2": "DE",
+      "name_en": "Germany",
+      "name_ar": "ألمانيا",
+      "states": [
+        {
+          "name_en": "Baden-Württemberg",
+          "name_ar": "بادن-فورتمبيرغ"
+        },
+        {
+          "name_en": "Bavaria",
+          "name_ar": "بافاريا"
+        },
+        {
+          "name_en": "Berlin",
+          "name_ar": "برلين"
+        },
+        {
+          "name_en": "Brandenburg",
+          "name_ar": "براندنبورغ"
+        },
+        {
+          "name_en": "Bremen",
+          "name_ar": "بريمن"
+        },
+        {
+          "name_en": "Hamburg",
+          "name_ar": "هامبورغ"
+        },
+        {
+          "name_en": "Hesse",
+          "name_ar": "هيس"
+        },
+        {
+          "name_en": "Lower Saxony",
+          "name_ar": "ساكسونيا السفلى"
+        },
+        {
+          "name_en": "Mecklenburg-Vorpommern",
+          "name_ar": "مكلنبورغ-فوربومرن"
+        },
+        {
+          "name_en": "North Rhine-Westphalia",
+          "name_ar": "شمال الراين-وستفاليا"
+        },
+        {
+          "name_en": "Rhineland-Palatinate",
+          "name_ar": "راينلاند-بفالتس"
+        },
+        {
+          "name_en": "Saarland",
+          "name_ar": "سارلاند"
+        },
+        {
+          "name_en": "Saxony",
+          "name_ar": "ساكسونيا"
+        },
+        {
+          "name_en": "Saxony-Anhalt",
+          "name_ar": "ساكسونيا-أنهالت"
+        },
+        {
+          "name_en": "Schleswig-Holstein",
+          "name_ar": "شليسفيغ-هولشتاين"
+        },
+        {
+          "name_en": "Thuringia",
+          "name_ar": "تورينغن"
+        }
+      ]
+    },
+    {
+      "iso2": "GR",
+      "name_en": "Greece",
+      "name_ar": "اليونان",
+      "states": [
+        {
+          "name_en": "Attica",
+          "name_ar": "أتيكا"
+        },
+        {
+          "name_en": "Central Greece",
+          "name_ar": "وسط اليونان"
+        },
+        {
+          "name_en": "Central Macedonia",
+          "name_ar": "وسط مقدونيا"
+        },
+        {
+          "name_en": "Crete",
+          "name_ar": "كريت"
+        },
+        {
+          "name_en": "East Macedonia and Thrace",
+          "name_ar": "شرق مقدونيا وتراقيا"
+        },
+        {
+          "name_en": "Epirus",
+          "name_ar": "إبيروس"
+        },
+        {
+          "name_en": "Ionian Islands",
+          "name_ar": "الجزر الأيونية"
+        },
+        {
+          "name_en": "North Aegean",
+          "name_ar": "شمال إيجة"
+        },
+        {
+          "name_en": "Peloponnese",
+          "name_ar": "بيلوبونيز"
+        },
+        {
+          "name_en": "South Aegean",
+          "name_ar": "جنوب إيجة"
+        },
+        {
+          "name_en": "Thessaly",
+          "name_ar": "تساليا"
+        },
+        {
+          "name_en": "West Greece",
+          "name_ar": "غرب اليونان"
+        },
+        {
+          "name_en": "West Macedonia",
+          "name_ar": "غرب مقدونيا"
+        }
+      ]
+    },
+    {
+      "iso2": "HU",
+      "name_en": "Hungary",
+      "name_ar": "المجر",
+      "states": [
+        {
+          "name_en": "Budapest",
+          "name_ar": "بودابست"
+        },
+        {
+          "name_en": "Bács-Kiskun",
+          "name_ar": "باش-كيشكون"
+        },
+        {
+          "name_en": "Baranya",
+          "name_ar": "بارانيا"
+        },
+        {
+          "name_en": "Békés",
+          "name_ar": "بيكيش"
+        },
+        {
+          "name_en": "Borsod-Abaúj-Zemplén",
+          "name_ar": "بورشود-أباوي-زمبلين"
+        },
+        {
+          "name_en": "Csongrád-Csanád",
+          "name_ar": "تشونغراد-تشناد"
+        },
+        {
+          "name_en": "Fejér",
+          "name_ar": "فير"
+        },
+        {
+          "name_en": "Győr-Moson-Sopron",
+          "name_ar": "جور-موشون-سوبرون"
+        },
+        {
+          "name_en": "Hajdú-Bihar",
+          "name_ar": "هايدو-بيهار"
+        },
+        {
+          "name_en": "Heves",
+          "name_ar": "هيفيش"
+        },
+        {
+          "name_en": "Jász-Nagykun-Szolnok",
+          "name_ar": "ياز-ناجكون-سولنوك"
+        },
+        {
+          "name_en": "Komárom-Esztergom",
+          "name_ar": "كوماروم-إسترغوم"
+        },
+        {
+          "name_en": "Nógrád",
+          "name_ar": "نوغراد"
+        },
+        {
+          "name_en": "Pest",
+          "name_ar": "بيست"
+        },
+        {
+          "name_en": "Somogy",
+          "name_ar": "شومودي"
+        },
+        {
+          "name_en": "Szabolcs-Szatmár-Bereg",
+          "name_ar": "سابولتش-ساتمار-بريغ"
+        },
+        {
+          "name_en": "Tolna",
+          "name_ar": "تولنا"
+        },
+        {
+          "name_en": "Vas",
+          "name_ar": "فاش"
+        },
+        {
+          "name_en": "Veszprém",
+          "name_ar": "فيسبريم"
+        },
+        {
+          "name_en": "Zala",
+          "name_ar": "زالا"
+        }
+      ]
+    },
+    {
+      "iso2": "IS",
+      "name_en": "Iceland",
+      "name_ar": "آيسلندا",
+      "states": [
+        {
+          "name_en": "Capital Region",
+          "name_ar": "منطقة العاصمة"
+        },
+        {
+          "name_en": "Southern Peninsula",
+          "name_ar": "شبه الجزيرة الجنوبية"
+        },
+        {
+          "name_en": "Western Region",
+          "name_ar": "المنطقة الغربية"
+        },
+        {
+          "name_en": "Westfjords",
+          "name_ar": "الفيوردات الغربية"
+        },
+        {
+          "name_en": "Northwestern Region",
+          "name_ar": "المنطقة الشمالية الغربية"
+        },
+        {
+          "name_en": "Northeastern Region",
+          "name_ar": "المنطقة الشمالية الشرقية"
+        },
+        {
+          "name_en": "Eastern Region",
+          "name_ar": "المنطقة الشرقية"
+        },
+        {
+          "name_en": "Southern Region",
+          "name_ar": "المنطقة الجنوبية"
+        }
+      ]
+    },
+    {
+      "iso2": "IE",
+      "name_en": "Ireland",
+      "name_ar": "أيرلندا",
+      "states": [
+        {
+          "name_en": "Connacht",
+          "name_ar": "كوناخت"
+        },
+        {
+          "name_en": "Leinster",
+          "name_ar": "لينستر"
+        },
+        {
+          "name_en": "Munster",
+          "name_ar": "مونستر"
+        },
+        {
+          "name_en": "Ulster",
+          "name_ar": "أولستر"
+        }
+      ]
+    },
+    {
+      "iso2": "IT",
+      "name_en": "Italy",
+      "name_ar": "إيطاليا",
+      "states": [
+        {
+          "name_en": "Abruzzo",
+          "name_ar": "أبروتسو"
+        },
+        {
+          "name_en": "Aosta Valley",
+          "name_ar": "وادي أوستا"
+        },
+        {
+          "name_en": "Apulia",
+          "name_ar": "أبوليا"
+        },
+        {
+          "name_en": "Basilicata",
+          "name_ar": "باسيليكاتا"
+        },
+        {
+          "name_en": "Calabria",
+          "name_ar": "كالابريا"
+        },
+        {
+          "name_en": "Campania",
+          "name_ar": "كامبانيا"
+        },
+        {
+          "name_en": "Emilia-Romagna",
+          "name_ar": "إميليا رومانيا"
+        },
+        {
+          "name_en": "Friuli-Venezia Giulia",
+          "name_ar": "فريولي فينيتسيا جوليا"
+        },
+        {
+          "name_en": "Lazio",
+          "name_ar": "لاتسيو"
+        },
+        {
+          "name_en": "Liguria",
+          "name_ar": "ليغوريا"
+        },
+        {
+          "name_en": "Lombardy",
+          "name_ar": "لومبارديا"
+        },
+        {
+          "name_en": "Marche",
+          "name_ar": "ماركي"
+        },
+        {
+          "name_en": "Molise",
+          "name_ar": "موليز"
+        },
+        {
+          "name_en": "Piedmont",
+          "name_ar": "بيمونتي"
+        },
+        {
+          "name_en": "Sardinia",
+          "name_ar": "سردينيا"
+        },
+        {
+          "name_en": "Sicily",
+          "name_ar": "صقلية"
+        },
+        {
+          "name_en": "Trentino-Alto Adige",
+          "name_ar": "ترينتينو ألتو أديجي"
+        },
+        {
+          "name_en": "Tuscany",
+          "name_ar": "توسكانا"
+        },
+        {
+          "name_en": "Umbria",
+          "name_ar": "أومبريا"
+        },
+        {
+          "name_en": "Veneto",
+          "name_ar": "فينيتو"
+        }
+      ]
+    },
+    {
+      "iso2": "LV",
+      "name_en": "Latvia",
+      "name_ar": "لاتفيا",
+      "states": [
+        {
+          "name_en": "Riga",
+          "name_ar": "ريغا"
+        },
+        {
+          "name_en": "Vidzeme",
+          "name_ar": "فيدزمي"
+        },
+        {
+          "name_en": "Latgale",
+          "name_ar": "لاتغالي"
+        },
+        {
+          "name_en": "Zemgale",
+          "name_ar": "زيمغالي"
+        },
+        {
+          "name_en": "Kurzeme",
+          "name_ar": "كورزمي"
+        }
+      ]
+    },
+    {
+      "iso2": "LT",
+      "name_en": "Lithuania",
+      "name_ar": "ليتوانيا",
+      "states": [
+        {
+          "name_en": "Alytus",
+          "name_ar": "أليتوس"
+        },
+        {
+          "name_en": "Kaunas",
+          "name_ar": "كاوناس"
+        },
+        {
+          "name_en": "Klaipėda",
+          "name_ar": "كلايبيدا"
+        },
+        {
+          "name_en": "Marijampolė",
+          "name_ar": "ماريامبولي"
+        },
+        {
+          "name_en": "Panevėžys",
+          "name_ar": "بانيفيزيس"
+        },
+        {
+          "name_en": "Šiauliai",
+          "name_ar": "شياولياي"
+        },
+        {
+          "name_en": "Tauragė",
+          "name_ar": "تاوراغي"
+        },
+        {
+          "name_en": "Telšiai",
+          "name_ar": "تيلشياي"
+        },
+        {
+          "name_en": "Utena",
+          "name_ar": "أوتينا"
+        },
+        {
+          "name_en": "Vilnius",
+          "name_ar": "فيلنيوس"
+        }
+      ]
+    },
+    {
+      "iso2": "LU",
+      "name_en": "Luxembourg",
+      "name_ar": "لوكسمبورغ",
+      "states": [
+        {
+          "name_en": "Diekirch",
+          "name_ar": "ديكيرش"
+        },
+        {
+          "name_en": "Grevenmacher",
+          "name_ar": "غريفينماتشر"
+        },
+        {
+          "name_en": "Luxembourg",
+          "name_ar": "لوكسمبورغ"
+        }
+      ]
+    },
+    {
+      "iso2": "MT",
+      "name_en": "Malta",
+      "name_ar": "مالطا",
+      "states": [
+        {
+          "name_en": "Gozo",
+          "name_ar": "غوزو"
+        },
+        {
+          "name_en": "Malta",
+          "name_ar": "مالطا"
+        }
+      ]
+    },
+    {
+      "iso2": "MD",
+      "name_en": "Moldova",
+      "name_ar": "مولدوفا",
+      "states": [
+        {
+          "name_en": "Anenii Noi",
+          "name_ar": "أنيني نوي"
+        },
+        {
+          "name_en": "Bălți",
+          "name_ar": "بالتسي"
+        },
+        {
+          "name_en": "Basarabeasca",
+          "name_ar": "باسارابياسكا"
+        },
+        {
+          "name_en": "Briceni",
+          "name_ar": "بريشيني"
+        },
+        {
+          "name_en": "Cahul",
+          "name_ar": "كاهول"
+        },
+        {
+          "name_en": "Cantemir",
+          "name_ar": "كانتمير"
+        },
+        {
+          "name_en": "Călărași",
+          "name_ar": "كالاراشي"
+        },
+        {
+          "name_en": "Căușeni",
+          "name_ar": "كاوسيني"
+        },
+        {
+          "name_en": "Cimișlia",
+          "name_ar": "تشيميشليا"
+        },
+        {
+          "name_en": "Criuleni",
+          "name_ar": "كريوليني"
+        },
+        {
+          "name_en": "Dondușeni",
+          "name_ar": "دوندوشيني"
+        },
+        {
+          "name_en": "Drochia",
+          "name_ar": "دروكيا"
+        },
+        {
+          "name_en": "Dubăsari",
+          "name_ar": "دوباساري"
+        },
+        {
+          "name_en": "Edineț",
+          "name_ar": "إيدينيت"
+        },
+        {
+          "name_en": "Fălești",
+          "name_ar": "فاليتشي"
+        },
+        {
+          "name_en": "Florești",
+          "name_ar": "فلوريشتي"
+        },
+        {
+          "name_en": "Gagauzia",
+          "name_ar": "غاغاوزيا"
+        },
+        {
+          "name_en": "Glodeni",
+          "name_ar": "غلوديني"
+        },
+        {
+          "name_en": "Hîncești",
+          "name_ar": "هينتشيشت"
+        },
+        {
+          "name_en": "Ialoveni",
+          "name_ar": "يالوفيني"
+        },
+        {
+          "name_en": "Leova",
+          "name_ar": "ليوفا"
+        },
+        {
+          "name_en": "Nisporeni",
+          "name_ar": "نيسبوريني"
+        },
+        {
+          "name_en": "Ocnița",
+          "name_ar": "أوكنيتا"
+        },
+        {
+          "name_en": "Orhei",
+          "name_ar": "أورهي"
+        },
+        {
+          "name_en": "Rezina",
+          "name_ar": "ريزينا"
+        },
+        {
+          "name_en": "Rîșcani",
+          "name_ar": "ريشكاني"
+        },
+        {
+          "name_en": "Sîngerei",
+          "name_ar": "سينغيري"
+        },
+        {
+          "name_en": "Soroca",
+          "name_ar": "سوروكا"
+        },
+        {
+          "name_en": "Strășeni",
+          "name_ar": "ستريشيني"
+        },
+        {
+          "name_en": "Șoldănești",
+          "name_ar": "شولدانيشت"
+        },
+        {
+          "name_en": "Ștefan Vodă",
+          "name_ar": "شتيفان فودا"
+        },
+        {
+          "name_en": "Taraclia",
+          "name_ar": "تاراكليا"
+        },
+        {
+          "name_en": "Telenești",
+          "name_ar": "تيلينيشتي"
+        },
+        {
+          "name_en": "Transnistria",
+          "name_ar": "ترانسنيستريا"
+        },
+        {
+          "name_en": "Ungheni",
+          "name_ar": "أونغيني"
+        },
+        {
+          "name_en": "Chișinău",
+          "name_ar": "كيشيناو"
+        }
+      ]
+    },
+    {
+      "iso2": "NL",
+      "name_en": "Netherlands",
+      "name_ar": "هولندا",
+      "states": [
+        {
+          "name_en": "Drenthe",
+          "name_ar": "درينته"
+        },
+        {
+          "name_en": "Flevoland",
+          "name_ar": "فليفولاند"
+        },
+        {
+          "name_en": "Friesland",
+          "name_ar": "فريسلاند"
+        },
+        {
+          "name_en": "Gelderland",
+          "name_ar": "خيلدرلاند"
+        },
+        {
+          "name_en": "Groningen",
+          "name_ar": "خرونينجن"
+        },
+        {
+          "name_en": "Limburg",
+          "name_ar": "ليمبورغ"
+        },
+        {
+          "name_en": "North Brabant",
+          "name_ar": "شمال برابانت"
+        },
+        {
+          "name_en": "North Holland",
+          "name_ar": "شمال هولندا"
+        },
+        {
+          "name_en": "Overijssel",
+          "name_ar": "أوفيرايسل"
+        },
+        {
+          "name_en": "South Holland",
+          "name_ar": "جنوب هولندا"
+        },
+        {
+          "name_en": "Utrecht",
+          "name_ar": "أوتريخت"
+        },
+        {
+          "name_en": "Zeeland",
+          "name_ar": "زيلاند"
+        }
+      ]
+    },
+    {
+      "iso2": "NO",
+      "name_en": "Norway",
+      "name_ar": "النرويج",
+      "states": [
+        {
+          "name_en": "Oslo",
+          "name_ar": "أوسلو"
+        },
+        {
+          "name_en": "Rogaland",
+          "name_ar": "روغالاند"
+        },
+        {
+          "name_en": "Møre og Romsdal",
+          "name_ar": "موره ورومسدال"
+        },
+        {
+          "name_en": "Nordland",
+          "name_ar": "نوردلاند"
+        },
+        {
+          "name_en": "Viken",
+          "name_ar": "فيكن"
+        },
+        {
+          "name_en": "Innlandet",
+          "name_ar": "إنلاندت"
+        },
+        {
+          "name_en": "Vestfold og Telemark",
+          "name_ar": "فيستفولد وتيليمارك"
+        },
+        {
+          "name_en": "Agder",
+          "name_ar": "أغدر"
+        },
+        {
+          "name_en": "Vestland",
+          "name_ar": "فيستلاند"
+        },
+        {
+          "name_en": "Trøndelag",
+          "name_ar": "تروندلاغ"
+        },
+        {
+          "name_en": "Troms og Finnmark",
+          "name_ar": "ترومس وفينمارك"
+        }
+      ]
+    },
+    {
+      "iso2": "PL",
+      "name_en": "Poland",
+      "name_ar": "بولندا",
+      "states": [
+        {
+          "name_en": "Greater Poland",
+          "name_ar": "بولندا الكبرى"
+        },
+        {
+          "name_en": "Kuyavian-Pomeranian",
+          "name_ar": "كويافيا-بوميرانيا"
+        },
+        {
+          "name_en": "Lesser Poland",
+          "name_ar": "بولندا الصغرى"
+        },
+        {
+          "name_en": "Łódź",
+          "name_ar": "وودج"
+        },
+        {
+          "name_en": "Lower Silesian",
+          "name_ar": "سيليزيا السفلى"
+        },
+        {
+          "name_en": "Lublin",
+          "name_ar": "لوبلين"
+        },
+        {
+          "name_en": "Lubusz",
+          "name_ar": "لوبوس"
+        },
+        {
+          "name_en": "Masovian",
+          "name_ar": "ماسوفيا"
+        },
+        {
+          "name_en": "Opole",
+          "name_ar": "أوبولي"
+        },
+        {
+          "name_en": "Podlaskie",
+          "name_ar": "بودلاسكي"
+        },
+        {
+          "name_en": "Pomeranian",
+          "name_ar": "بوميرانيا"
+        },
+        {
+          "name_en": "Silesian",
+          "name_ar": "سيليزيا"
+        },
+        {
+          "name_en": "Subcarpathian",
+          "name_ar": "كارباتيا السفلى"
+        },
+        {
+          "name_en": "Świętokrzyskie",
+          "name_ar": "شفينتوكشيسكي"
+        },
+        {
+          "name_en": "Warmian-Masurian",
+          "name_ar": "فارميا-مازوريا"
+        },
+        {
+          "name_en": "West Pomeranian",
+          "name_ar": "بوميرانيا الغربية"
+        }
+      ]
+    },
+    {
+      "iso2": "PT",
+      "name_en": "Portugal",
+      "name_ar": "البرتغال",
+      "states": [
+        {
+          "name_en": "Aveiro",
+          "name_ar": "أفيرو"
+        },
+        {
+          "name_en": "Azores",
+          "name_ar": "جزر الأزور"
+        },
+        {
+          "name_en": "Beja",
+          "name_ar": "بيجا"
+        },
+        {
+          "name_en": "Braga",
+          "name_ar": "براغا"
+        },
+        {
+          "name_en": "Bragança",
+          "name_ar": "براغانكا"
+        },
+        {
+          "name_en": "Castelo Branco",
+          "name_ar": "كاستيلو برانكو"
+        },
+        {
+          "name_en": "Coimbra",
+          "name_ar": "كويمبرا"
+        },
+        {
+          "name_en": "Évora",
+          "name_ar": "إيفورا"
+        },
+        {
+          "name_en": "Faro",
+          "name_ar": "فارو"
+        },
+        {
+          "name_en": "Guarda",
+          "name_ar": "غواردا"
+        },
+        {
+          "name_en": "Leiria",
+          "name_ar": "لييريا"
+        },
+        {
+          "name_en": "Lisbon",
+          "name_ar": "لشبونة"
+        },
+        {
+          "name_en": "Madeira",
+          "name_ar": "ماديرا"
+        },
+        {
+          "name_en": "Portalegre",
+          "name_ar": "بورتاليغري"
+        },
+        {
+          "name_en": "Porto",
+          "name_ar": "بورتو"
+        },
+        {
+          "name_en": "Santarém",
+          "name_ar": "سانتاريم"
+        },
+        {
+          "name_en": "Setúbal",
+          "name_ar": "سيوبال"
+        },
+        {
+          "name_en": "Viana do Castelo",
+          "name_ar": "فيانا دو كاستيلو"
+        },
+        {
+          "name_en": "Vila Real",
+          "name_ar": "فيلا ريال"
+        },
+        {
+          "name_en": "Viseu",
+          "name_ar": "فيزيو"
+        }
+      ]
+    },
+    {
+      "iso2": "RO",
+      "name_en": "Romania",
+      "name_ar": "رومانيا",
+      "states": [
+        {
+          "name_en": "Alba",
+          "name_ar": "ألبا"
+        },
+        {
+          "name_en": "Arad",
+          "name_ar": "أراد"
+        },
+        {
+          "name_en": "Argeș",
+          "name_ar": "أرجيش"
+        },
+        {
+          "name_en": "Bacău",
+          "name_ar": "باكاو"
+        },
+        {
+          "name_en": "Bihor",
+          "name_ar": "بيهور"
+        },
+        {
+          "name_en": "Bistrița-Năsăud",
+          "name_ar": "بيستريتسا-ناسود"
+        },
+        {
+          "name_en": "Botoșani",
+          "name_ar": "بوتوشاني"
+        },
+        {
+          "name_en": "Brașov",
+          "name_ar": "براشوف"
+        },
+        {
+          "name_en": "Brăila",
+          "name_ar": "برايلا"
+        },
+        {
+          "name_en": "Bucharest",
+          "name_ar": "بوخارست"
+        },
+        {
+          "name_en": "Buzău",
+          "name_ar": "بوزاو"
+        },
+        {
+          "name_en": "Călărași",
+          "name_ar": "كالاراشي"
+        },
+        {
+          "name_en": "Caraș-Severin",
+          "name_ar": "كاراش-سيفيرين"
+        },
+        {
+          "name_en": "Cluj",
+          "name_ar": "كلوج"
+        },
+        {
+          "name_en": "Constanța",
+          "name_ar": "كونستانتسا"
+        },
+        {
+          "name_en": "Covasna",
+          "name_ar": "كوفاسنا"
+        },
+        {
+          "name_en": "Dâmbovița",
+          "name_ar": "دامبوفيتا"
+        },
+        {
+          "name_en": "Dolj",
+          "name_ar": "دولج"
+        },
+        {
+          "name_en": "Galați",
+          "name_ar": "غالاتس"
+        },
+        {
+          "name_en": "Giurgiu",
+          "name_ar": "جيورجو"
+        },
+        {
+          "name_en": "Gorj",
+          "name_ar": "غورج"
+        },
+        {
+          "name_en": "Harghita",
+          "name_ar": "هارغيتا"
+        },
+        {
+          "name_en": "Hunedoara",
+          "name_ar": "هوندوارا"
+        },
+        {
+          "name_en": "Ialomița",
+          "name_ar": "يالوميتا"
+        },
+        {
+          "name_en": "Iași",
+          "name_ar": "ياش"
+        },
+        {
+          "name_en": "Ilfov",
+          "name_ar": "إيلفوف"
+        },
+        {
+          "name_en": "Maramureș",
+          "name_ar": "ماراموريش"
+        },
+        {
+          "name_en": "Mehedinți",
+          "name_ar": "ميهيدينتسي"
+        },
+        {
+          "name_en": "Mureș",
+          "name_ar": "موريش"
+        },
+        {
+          "name_en": "Neamț",
+          "name_ar": "نيامتس"
+        },
+        {
+          "name_en": "Olt",
+          "name_ar": "أولت"
+        },
+        {
+          "name_en": "Prahova",
+          "name_ar": "براهوفا"
+        },
+        {
+          "name_en": "Sălaj",
+          "name_ar": "سالاج"
+        },
+        {
+          "name_en": "Satu Mare",
+          "name_ar": "ساتو ماري"
+        },
+        {
+          "name_en": "Sibiu",
+          "name_ar": "سيبيو"
+        },
+        {
+          "name_en": "Suceava",
+          "name_ar": "سوتشافا"
+        },
+        {
+          "name_en": "Teleorman",
+          "name_ar": "تيليورمان"
+        },
+        {
+          "name_en": "Timiș",
+          "name_ar": "تيميش"
+        },
+        {
+          "name_en": "Tulcea",
+          "name_ar": "تولسيا"
+        },
+        {
+          "name_en": "Vâlcea",
+          "name_ar": "فالتشا"
+        },
+        {
+          "name_en": "Vaslui",
+          "name_ar": "فاسلوي"
+        },
+        {
+          "name_en": "Vrancea",
+          "name_ar": "فرانتشا"
+        }
+      ]
+    },
+    {
+      "iso2": "RU",
+      "name_en": "Russia",
+      "name_ar": "روسيا",
+      "states": [
+        {
+          "name_en": "Republic of Adygea",
+          "name_ar": "أديغيا"
+        },
+        {
+          "name_en": "Republic of Altai",
+          "name_ar": "ألتاي"
+        },
+        {
+          "name_en": "Altai Krai",
+          "name_ar": "إقليم ألتاي"
+        },
+        {
+          "name_en": "Amur Oblast",
+          "name_ar": "أوبلاست أمور"
+        },
+        {
+          "name_en": "Arkhangelsk Oblast",
+          "name_ar": "أوبلاست أرخانغلسك"
+        },
+        {
+          "name_en": "Astrakhan Oblast",
+          "name_ar": "أوبلاست أستراخان"
+        },
+        {
+          "name_en": "Republic of Bashkortostan",
+          "name_ar": "باشكورستان"
+        },
+        {
+          "name_en": "Belgorod Oblast",
+          "name_ar": "أوبلاست بيلغورود"
+        },
+        {
+          "name_en": "Bryansk Oblast",
+          "name_ar": "أوبلاست بريانسك"
+        },
+        {
+          "name_en": "Republic of Buryatia",
+          "name_ar": "بورياتيا"
+        },
+        {
+          "name_en": "Chechen Republic",
+          "name_ar": "شيشان"
+        },
+        {
+          "name_en": "Chelyabinsk Oblast",
+          "name_ar": "أوبلاست تشيليابنسك"
+        },
+        {
+          "name_en": "Chukotka Autonomous Okrug",
+          "name_ar": "تشوكوتكا"
+        },
+        {
+          "name_en": "Chuvash Republic",
+          "name_ar": "تشوفاشيا"
+        },
+        {
+          "name_en": "Republic of Dagestan",
+          "name_ar": "داغستان"
+        },
+        {
+          "name_en": "Republic of Ingushetia",
+          "name_ar": "إنغوشيتيا"
+        },
+        {
+          "name_en": "Irkutsk Oblast",
+          "name_ar": "أوبلاست إركوتسك"
+        },
+        {
+          "name_en": "Ivanovo Oblast",
+          "name_ar": "أوبلاست إيفانوفو"
+        },
+        {
+          "name_en": "Jewish Autonomous Oblast",
+          "name_ar": "المنطقة اليهودية"
+        },
+        {
+          "name_en": "Kabardino-Balkar Republic",
+          "name_ar": "قبردينو-بلقاريا"
+        },
+        {
+          "name_en": "Kaliningrad Oblast",
+          "name_ar": "أوبلاست كالينينغراد"
+        },
+        {
+          "name_en": "Republic of Kalmykia",
+          "name_ar": "قلميقيا"
+        },
+        {
+          "name_en": "Kaluga Oblast",
+          "name_ar": "أوبلاست كالوغا"
+        },
+        {
+          "name_en": "Kamchatka Krai",
+          "name_ar": "كامشاتكا"
+        },
+        {
+          "name_en": "Karachay-Cherkess Republic",
+          "name_ar": "قراتشاي-تشيركيسيا"
+        },
+        {
+          "name_en": "Republic of Karelia",
+          "name_ar": "كاريليا"
+        },
+        {
+          "name_en": "Kemerovo Oblast",
+          "name_ar": "أوبلاست كيميروفو"
+        },
+        {
+          "name_en": "Khabarovsk Krai",
+          "name_ar": "خاباروفسك"
+        },
+        {
+          "name_en": "Republic of Khakassia",
+          "name_ar": "خقاسيا"
+        },
+        {
+          "name_en": "Khanty-Mansi Autonomous Okrug",
+          "name_ar": "خانتي-مانسي"
+        },
+        {
+          "name_en": "Kirov Oblast",
+          "name_ar": "أوبلاست كيروف"
+        },
+        {
+          "name_en": "Komi Republic",
+          "name_ar": "كومي"
+        },
+        {
+          "name_en": "Kostroma Oblast",
+          "name_ar": "أوبلاست كوستروما"
+        },
+        {
+          "name_en": "Krasnodar Krai",
+          "name_ar": "كراسنودار"
+        },
+        {
+          "name_en": "Krasnoyarsk Krai",
+          "name_ar": "كراسنويارسك"
+        },
+        {
+          "name_en": "Kurgan Oblast",
+          "name_ar": "أوبلاست كورغان"
+        },
+        {
+          "name_en": "Kursk Oblast",
+          "name_ar": "أوبلاست كورسك"
+        },
+        {
+          "name_en": "Leningrad Oblast",
+          "name_ar": "أوبلاست لينينغراد"
+        },
+        {
+          "name_en": "Lipetsk Oblast",
+          "name_ar": "أوبلاست ليبيتسك"
+        },
+        {
+          "name_en": "Magadan Oblast",
+          "name_ar": "أوبلاست ماغادان"
+        },
+        {
+          "name_en": "Mari El Republic",
+          "name_ar": "ماري إل"
+        },
+        {
+          "name_en": "Republic of Mordovia",
+          "name_ar": "موردوفيا"
+        },
+        {
+          "name_en": "Moscow",
+          "name_ar": "موسكو"
+        },
+        {
+          "name_en": "Moscow Oblast",
+          "name_ar": "أوبلاست موسكو"
+        },
+        {
+          "name_en": "Murmansk Oblast",
+          "name_ar": "أوبلاست مورمانسك"
+        },
+        {
+          "name_en": "Nenets Autonomous Okrug",
+          "name_ar": "نينيتس"
+        },
+        {
+          "name_en": "Nizhny Novgorod Oblast",
+          "name_ar": "أوبلاست نيجني نوفغورود"
+        },
+        {
+          "name_en": "Novgorod Oblast",
+          "name_ar": "أوبلاست نوفغورود"
+        },
+        {
+          "name_en": "Novosibirsk Oblast",
+          "name_ar": "أوبلاست نوفوسيبيرسك"
+        },
+        {
+          "name_en": "Omsk Oblast",
+          "name_ar": "أوبلاست أومسك"
+        },
+        {
+          "name_en": "Orenburg Oblast",
+          "name_ar": "أوبلاست أورنبرغ"
+        },
+        {
+          "name_en": "Oryol Oblast",
+          "name_ar": "أوبلاست أوريول"
+        },
+        {
+          "name_en": "Penza Oblast",
+          "name_ar": "أوبلاست بينزا"
+        },
+        {
+          "name_en": "Perm Krai",
+          "name_ar": "بيرم"
+        },
+        {
+          "name_en": "Primorsky Krai",
+          "name_ar": "بريمورسكي"
+        },
+        {
+          "name_en": "Pskov Oblast",
+          "name_ar": "أوبلاست بسكوف"
+        },
+        {
+          "name_en": "Rostov Oblast",
+          "name_ar": "أوبلاست روستوف"
+        },
+        {
+          "name_en": "Ryazan Oblast",
+          "name_ar": "أوبلاست ريازان"
+        },
+        {
+          "name_en": "Saint Petersburg",
+          "name_ar": "سانت بطرسبرغ"
+        },
+        {
+          "name_en": "Sakha Republic (Yakutia)",
+          "name_ar": "ياقوتيا"
+        },
+        {
+          "name_en": "Sakhalin Oblast",
+          "name_ar": "أوبلاست سخالين"
+        },
+        {
+          "name_en": "Samara Oblast",
+          "name_ar": "أوبلاست سمارا"
+        },
+        {
+          "name_en": "Saratov Oblast",
+          "name_ar": "أوبلاست ساراتوف"
+        },
+        {
+          "name_en": "Republic of North Ossetia-Alania",
+          "name_ar": "أوسيتيا الشمالية-ألانيا"
+        },
+        {
+          "name_en": "Smolensk Oblast",
+          "name_ar": "أوبلاست سمولينسك"
+        },
+        {
+          "name_en": "Stavropol Krai",
+          "name_ar": "ستافروبول"
+        },
+        {
+          "name_en": "Sverdlovsk Oblast",
+          "name_ar": "أوبلاست سفيردلوفسك"
+        },
+        {
+          "name_en": "Tambov Oblast",
+          "name_ar": "أوبلاست تامبوف"
+        },
+        {
+          "name_en": "Republic of Tatarstan",
+          "name_ar": "تتارستان"
+        },
+        {
+          "name_en": "Tomsk Oblast",
+          "name_ar": "أوبلاست تومسك"
+        },
+        {
+          "name_en": "Tula Oblast",
+          "name_ar": "أوبلاست تولا"
+        },
+        {
+          "name_en": "Tver Oblast",
+          "name_ar": "أوبلاست تفير"
+        },
+        {
+          "name_en": "Tyumen Oblast",
+          "name_ar": "أوبلاست تيومين"
+        },
+        {
+          "name_en": "Republic of Tyva",
+          "name_ar": "توفا"
+        },
+        {
+          "name_en": "Udmurt Republic",
+          "name_ar": "أودمورتيا"
+        },
+        {
+          "name_en": "Ulyanovsk Oblast",
+          "name_ar": "أوبلاست أوليانوفسك"
+        },
+        {
+          "name_en": "Vladimir Oblast",
+          "name_ar": "أوبلاست فلاديمير"
+        },
+        {
+          "name_en": "Volgograd Oblast",
+          "name_ar": "أوبلاست فولغوغراد"
+        },
+        {
+          "name_en": "Vologda Oblast",
+          "name_ar": "أوبلاست فولوغدا"
+        },
+        {
+          "name_en": "Voronezh Oblast",
+          "name_ar": "أوبلاست فورونيج"
+        },
+        {
+          "name_en": "Yamalo-Nenets Autonomous Okrug",
+          "name_ar": "يامالو-نينيتس"
+        },
+        {
+          "name_en": "Yaroslavl Oblast",
+          "name_ar": "أوبلاست ياروسلافل"
+        },
+        {
+          "name_en": "Zabaykalsky Krai",
+          "name_ar": "زايبايكالسكي"
+        }
+      ]
+    },
+    {
+      "iso2": "SM",
+      "name_en": "San Marino",
+      "name_ar": "سان مارينو",
+      "states": [
+        {
+          "name_en": "Acquaviva",
+          "name_ar": "أكوايفيفا"
+        },
+        {
+          "name_en": "Borgo Maggiore",
+          "name_ar": "بورجو ماجيوري"
+        },
+        {
+          "name_en": "Chiesanuova",
+          "name_ar": "تشيزانويفا"
+        },
+        {
+          "name_en": "Domagnano",
+          "name_ar": "دومانيانو"
+        },
+        {
+          "name_en": "Faetano",
+          "name_ar": "فايتانو"
+        },
+        {
+          "name_en": "Fiorentino",
+          "name_ar": "فيورنتينو"
+        },
+        {
+          "name_en": "Montegiardino",
+          "name_ar": "مونتجاردينو"
+        },
+        {
+          "name_en": "San Marino",
+          "name_ar": "سان مارينو"
+        },
+        {
+          "name_en": "Serravalle",
+          "name_ar": "سيرافالي"
+        }
+      ]
+    },
+    {
+      "iso2": "RS",
+      "name_en": "Serbia",
+      "name_ar": "صربيا",
+      "states": [
+        {
+          "name_en": "Belgrade",
+          "name_ar": "بلغراد"
+        },
+        {
+          "name_en": "Vojvodina",
+          "name_ar": "فويفودينا"
+        },
+        {
+          "name_en": "Šumadija and Western Serbia",
+          "name_ar": "شوماديا وصربيا الغربية"
+        },
+        {
+          "name_en": "Southern and Eastern Serbia",
+          "name_ar": "جنوب وشرق صربيا"
+        },
+        {
+          "name_en": "Kosovo and Metohija",
+          "name_ar": "كوسوفو وميتوهيا"
+        }
+      ]
+    },
+    {
+      "iso2": "SK",
+      "name_en": "Slovakia",
+      "name_ar": "سلوفاكيا",
+      "states": [
+        {
+          "name_en": "Bratislava",
+          "name_ar": "براتيسلافا"
+        },
+        {
+          "name_en": "Trnava",
+          "name_ar": "ترنافا"
+        },
+        {
+          "name_en": "Trenčín",
+          "name_ar": "ترينتشين"
+        },
+        {
+          "name_en": "Nitra",
+          "name_ar": "نيترا"
+        },
+        {
+          "name_en": "Žilina",
+          "name_ar": "جيلينا"
+        },
+        {
+          "name_en": "Banská Bystrica",
+          "name_ar": "بانسكا بيستريتسا"
+        },
+        {
+          "name_en": "Prešov",
+          "name_ar": "بريشوف"
+        },
+        {
+          "name_en": "Košice",
+          "name_ar": "كوشيتسه"
+        }
+      ]
+    },
+    {
+      "iso2": "SI",
+      "name_en": "Slovenia",
+      "name_ar": "سلوفينيا",
+      "states": [
+        {
+          "name_en": "Pomurska",
+          "name_ar": "بومورسكا"
+        },
+        {
+          "name_en": "Podravska",
+          "name_ar": "بودرافسكا"
+        },
+        {
+          "name_en": "Koroška",
+          "name_ar": "كوروشكا"
+        },
+        {
+          "name_en": "Savinjska",
+          "name_ar": "سافينيسكا"
+        },
+        {
+          "name_en": "Zasavska",
+          "name_ar": "زاسافسكا"
+        },
+        {
+          "name_en": "Spodnjeposavska",
+          "name_ar": "سبودنيه بوسافسكا"
+        },
+        {
+          "name_en": "Jugovzhodna Slovenija",
+          "name_ar": "يوجوفزودنا سلوفينيا"
+        },
+        {
+          "name_en": "Osrednjeslovenska",
+          "name_ar": "أوسريدنيسلوفينسكا"
+        },
+        {
+          "name_en": "Gorenjska",
+          "name_ar": "غورينسكا"
+        },
+        {
+          "name_en": "Notranjsko-kraška",
+          "name_ar": "نوترانيسكو-كراسكا"
+        },
+        {
+          "name_en": "Goriška",
+          "name_ar": "غوريسكا"
+        },
+        {
+          "name_en": "Obalno-kraška",
+          "name_ar": "أوبالنسكو-كراسكا"
+        }
+      ]
+    },
+    {
+      "iso2": "ES",
+      "name_en": "Spain",
+      "name_ar": "إسبانيا",
+      "states": [
+        {
+          "name_en": "Andalusia",
+          "name_ar": "أندلسيا"
+        },
+        {
+          "name_en": "Aragon",
+          "name_ar": "أراغون"
+        },
+        {
+          "name_en": "Asturias",
+          "name_ar": "أستورياس"
+        },
+        {
+          "name_en": "Balearic Islands",
+          "name_ar": "جزر البليار"
+        },
+        {
+          "name_en": "Basque Country",
+          "name_ar": "البلد الباسكي"
+        },
+        {
+          "name_en": "Canary Islands",
+          "name_ar": "جزر الكناري"
+        },
+        {
+          "name_en": "Cantabria",
+          "name_ar": "كانتابريا"
+        },
+        {
+          "name_en": "Castile and León",
+          "name_ar": "قشتالة وليون"
+        },
+        {
+          "name_en": "Castilla-La Mancha",
+          "name_ar": "قشتالة-لا مانتشا"
+        },
+        {
+          "name_en": "Catalonia",
+          "name_ar": "كاتالونيا"
+        },
+        {
+          "name_en": "Extremadura",
+          "name_ar": "إكستريمادورا"
+        },
+        {
+          "name_en": "Galicia",
+          "name_ar": "غاليسيا"
+        },
+        {
+          "name_en": "La Rioja",
+          "name_ar": "لا ريوخا"
+        },
+        {
+          "name_en": "Madrid",
+          "name_ar": "مدريد"
+        },
+        {
+          "name_en": "Murcia",
+          "name_ar": "مورسيا"
+        },
+        {
+          "name_en": "Navarre",
+          "name_ar": "نافارا"
+        },
+        {
+          "name_en": "Valencian Community",
+          "name_ar": "منطقة بلنسية"
+        }
+      ]
+    },
+    {
+      "iso2": "SE",
+      "name_en": "Sweden",
+      "name_ar": "السويد",
+      "states": [
+        {
+          "name_en": "Stockholm",
+          "name_ar": "ستوكهولم"
+        },
+        {
+          "name_en": "Västra Götaland",
+          "name_ar": "فاسترا غوتالاند"
+        },
+        {
+          "name_en": "Skåne",
+          "name_ar": "سكونه"
+        },
+        {
+          "name_en": "Uppsala",
+          "name_ar": "أوبسالا"
+        },
+        {
+          "name_en": "Östergötland",
+          "name_ar": "أوسترغوتلاند"
+        },
+        {
+          "name_en": "Jönköping",
+          "name_ar": "يونشوبينغ"
+        },
+        {
+          "name_en": "Kronoberg",
+          "name_ar": "كرونوبيرغ"
+        },
+        {
+          "name_en": "Kalmar",
+          "name_ar": "كالمار"
+        },
+        {
+          "name_en": "Gotland",
+          "name_ar": "جوتلاند"
+        },
+        {
+          "name_en": "Blekinge",
+          "name_ar": "بليكينغه"
+        },
+        {
+          "name_en": "Södermanland",
+          "name_ar": "سودرمانلاند"
+        },
+        {
+          "name_en": "Västmanland",
+          "name_ar": "فيستمانلاند"
+        },
+        {
+          "name_en": "Dalarna",
+          "name_ar": "دالارنا"
+        },
+        {
+          "name_en": "Gävleborg",
+          "name_ar": "يفلبورغ"
+        },
+        {
+          "name_en": "Västernorrland",
+          "name_ar": "فيسترنورلاند"
+        },
+        {
+          "name_en": "Jämtland",
+          "name_ar": "يمتلاند"
+        },
+        {
+          "name_en": "Västerbotten",
+          "name_ar": "فاستربوتن"
+        },
+        {
+          "name_en": "Norrbotten",
+          "name_ar": "نوربوتن"
+        },
+        {
+          "name_en": "Halland",
+          "name_ar": "هالاند"
+        }
+      ]
+    },
+    {
+      "iso2": "CH",
+      "name_en": "Switzerland",
+      "name_ar": "سويسرا",
+      "states": [
+        {
+          "name_en": "Zurich",
+          "name_ar": "زيورخ"
+        },
+        {
+          "name_en": "Bern",
+          "name_ar": "برن"
+        },
+        {
+          "name_en": "Lucerne",
+          "name_ar": "لوزيرن"
+        },
+        {
+          "name_en": "Uri",
+          "name_ar": "أوري"
+        },
+        {
+          "name_en": "Schwyz",
+          "name_ar": "شفيتس"
+        },
+        {
+          "name_en": "Obwalden",
+          "name_ar": "أوبفالدن"
+        },
+        {
+          "name_en": "Nidwalden",
+          "name_ar": "نيدفالدن"
+        },
+        {
+          "name_en": "Glarus",
+          "name_ar": "غلاروس"
+        },
+        {
+          "name_en": "Zug",
+          "name_ar": "تسوغ"
+        },
+        {
+          "name_en": "Fribourg",
+          "name_ar": "فريبورغ"
+        },
+        {
+          "name_en": "Solothurn",
+          "name_ar": "سولوتورن"
+        },
+        {
+          "name_en": "Basel-Stadt",
+          "name_ar": "بازل-شتات"
+        },
+        {
+          "name_en": "Basel-Landschaft",
+          "name_ar": "بازل-لاندشافت"
+        },
+        {
+          "name_en": "Schaffhausen",
+          "name_ar": "شافهاوزن"
+        },
+        {
+          "name_en": "Appenzell Ausserrhoden",
+          "name_ar": "أبنزل أوسيرهودن"
+        },
+        {
+          "name_en": "Appenzell Innerrhoden",
+          "name_ar": "أبنزل إينرهودن"
+        },
+        {
+          "name_en": "St. Gallen",
+          "name_ar": "سانت غالن"
+        },
+        {
+          "name_en": "Graubünden",
+          "name_ar": "غراوبوندن"
+        },
+        {
+          "name_en": "Aargau",
+          "name_ar": "أرجاو"
+        },
+        {
+          "name_en": "Thurgau",
+          "name_ar": "ثورغاو"
+        },
+        {
+          "name_en": "Ticino",
+          "name_ar": "تيسينو"
+        },
+        {
+          "name_en": "Vaud",
+          "name_ar": "فو"
+        },
+        {
+          "name_en": "Valais",
+          "name_ar": "فاليه"
+        },
+        {
+          "name_en": "Neuchâtel",
+          "name_ar": "نيوشاتل"
+        },
+        {
+          "name_en": "Geneva",
+          "name_ar": "جنيف"
+        },
+        {
+          "name_en": "Jura",
+          "name_ar": "جورا"
+        }
+      ]
+    },
+    {
+      "iso2": "UA",
+      "name_en": "Ukraine",
+      "name_ar": "أوكرانيا",
+      "states": [
+        {
+          "name_en": "Cherkasy Oblast",
+          "name_ar": "تشيركاسي أوبلاست"
+        },
+        {
+          "name_en": "Chernihiv Oblast",
+          "name_ar": "تشيرنيهيف أوبلاست"
+        },
+        {
+          "name_en": "Chernivtsi Oblast",
+          "name_ar": "تشيرنيفتسي أوبلاست"
+        },
+        {
+          "name_en": "Dnipropetrovsk Oblast",
+          "name_ar": "دنيبروبتروفسك أوبلاست"
+        },
+        {
+          "name_en": "Donetsk Oblast",
+          "name_ar": "دونيتسك أوبلاست"
+        },
+        {
+          "name_en": "Ivano-Frankivsk Oblast",
+          "name_ar": "إيفانو-فرانكيفسك أوبلاست"
+        },
+        {
+          "name_en": "Kharkiv Oblast",
+          "name_ar": "خاركيف أوبلاست"
+        },
+        {
+          "name_en": "Kherson Oblast",
+          "name_ar": "خيرسون أوبلاست"
+        },
+        {
+          "name_en": "Khmelnytskyi Oblast",
+          "name_ar": "خميلنيتسكي أوبلاست"
+        },
+        {
+          "name_en": "Kyiv Oblast",
+          "name_ar": "كييف أوبلاست"
+        },
+        {
+          "name_en": "Kirovohrad Oblast",
+          "name_ar": "كيروفوهراد أوبلاست"
+        },
+        {
+          "name_en": "Luhansk Oblast",
+          "name_ar": "لوهانسك أوبلاست"
+        },
+        {
+          "name_en": "Lviv Oblast",
+          "name_ar": "لفيف أوبلاست"
+        },
+        {
+          "name_en": "Mykolaiv Oblast",
+          "name_ar": "ميكولايف أوبلاست"
+        },
+        {
+          "name_en": "Odessa Oblast",
+          "name_ar": "أوديسا أوبلاست"
+        },
+        {
+          "name_en": "Poltava Oblast",
+          "name_ar": "بولتافا أوبلاست"
+        },
+        {
+          "name_en": "Rivne Oblast",
+          "name_ar": "ريفنا أوبلاست"
+        },
+        {
+          "name_en": "Sumy Oblast",
+          "name_ar": "سومي أوبلاست"
+        },
+        {
+          "name_en": "Ternopil Oblast",
+          "name_ar": "تيرنوبل أوبلاست"
+        },
+        {
+          "name_en": "Vinnytsia Oblast",
+          "name_ar": "فينيتسيا أوبلاست"
+        },
+        {
+          "name_en": "Volyn Oblast",
+          "name_ar": "فولين أوبلاست"
+        },
+        {
+          "name_en": "Zakarpattia Oblast",
+          "name_ar": "زاكارباتيا أوبلاست"
+        },
+        {
+          "name_en": "Zaporizhzhia Oblast",
+          "name_ar": "زابوريزهيا أوبلاست"
+        },
+        {
+          "name_en": "Zhytomyr Oblast",
+          "name_ar": "جيتومير أوبلاست"
+        },
+        {
+          "name_en": "Autonomous Republic of Crimea",
+          "name_ar": "جمهورية القرم ذاتية الحكم"
+        },
+        {
+          "name_en": "Kyiv",
+          "name_ar": "كييف"
+        },
+        {
+          "name_en": "Sevastopol",
+          "name_ar": "سيفاستوبول"
+        }
+      ]
+    },
+    {
+      "iso2": "GB",
+      "name_en": "United Kingdom",
+      "name_ar": "المملكة المتحدة",
+      "states": [
+        {
+          "name_en": "England",
+          "name_ar": "إنجلترا"
+        },
+        {
+          "name_en": "Scotland",
+          "name_ar": "اسكتلندا"
+        },
+        {
+          "name_en": "Wales",
+          "name_ar": "ويلز"
+        },
+        {
+          "name_en": "Northern Ireland",
+          "name_ar": "أيرلندا الشمالية"
+        }
+      ]
+    },
+    {
+      "iso2": "VA",
+      "name_en": "Vatican City",
+      "name_ar": "الفاتيكان",
+      "states": [
+        {
+          "name_en": "Vatican City",
+          "name_ar": "مدينة الفاتيكان"
+        }
+      ]
+    },
+    {
+      "iso2": "US",
+      "name_en": "United States",
+      "name_ar": "الولايات المتحدة",
+      "states": [
+        {"name_en": "Alabama", "name_ar": "ألاباما"},
+        {"name_en": "Alaska", "name_ar": "ألاسكا"},
+        {"name_en": "Arizona", "name_ar": "أريزونا"},
+        {"name_en": "Arkansas", "name_ar": "أركنساس"},
+        {"name_en": "California", "name_ar": "كاليفورنيا"},
+        {"name_en": "Colorado", "name_ar": "كولورادو"},
+        {"name_en": "Connecticut", "name_ar": "كونيتيكت"},
+        {"name_en": "Delaware", "name_ar": "ديلاوير"},
+        {"name_en": "Florida", "name_ar": "فلوريدا"},
+        {"name_en": "Georgia", "name_ar": "جورجيا"},
+        {"name_en": "Hawaii", "name_ar": "هاواي"},
+        {"name_en": "Idaho", "name_ar": "أيداهو"},
+        {"name_en": "Illinois", "name_ar": "إلينوي"},
+        {"name_en": "Indiana", "name_ar": "إنديانا"},
+        {"name_en": "Iowa", "name_ar": "آيوا"},
+        {"name_en": "Kansas", "name_ar": "كانساس"},
+        {"name_en": "Kentucky", "name_ar": "كنتاكي"},
+        {"name_en": "Louisiana", "name_ar": "لويزيانا"},
+        {"name_en": "Maine", "name_ar": "مين"},
+        {"name_en": "Maryland", "name_ar": "ماريلاند"},
+        {"name_en": "Massachusetts", "name_ar": "ماساتشوستس"},
+        {"name_en": "Michigan", "name_ar": "ميشيغان"},
+        {"name_en": "Minnesota", "name_ar": "مينيسوتا"},
+        {"name_en": "Mississippi", "name_ar": "ميسيسيبي"},
+        {"name_en": "Missouri", "name_ar": "ميسوري"},
+        {"name_en": "Montana", "name_ar": "مونتانا"},
+        {"name_en": "Nebraska", "name_ar": "نبراسكا"},
+        {"name_en": "Nevada", "name_ar": "نيفادا"},
+        {"name_en": "New Hampshire", "name_ar": "نيو هامبشاير"},
+        {"name_en": "New Jersey", "name_ar": "نيو جيرسي"},
+        {"name_en": "New Mexico", "name_ar": "نيو مكسيكو"},
+        {"name_en": "New York", "name_ar": "نيويورك"},
+        {"name_en": "North Carolina", "name_ar": "كارولاينا الشمالية"},
+        {"name_en": "North Dakota", "name_ar": "داكوتا الشمالية"},
+        {"name_en": "Ohio", "name_ar": "أوهايو"},
+        {"name_en": "Oklahoma", "name_ar": "أوكلاهوما"},
+        {"name_en": "Oregon", "name_ar": "أوريغون"},
+        {"name_en": "Pennsylvania", "name_ar": "بنسلفانيا"},
+        {"name_en": "Rhode Island", "name_ar": "رود آيلاند"},
+        {"name_en": "South Carolina", "name_ar": "كارولاينا الجنوبية"},
+        {"name_en": "South Dakota", "name_ar": "داكوتا الجنوبية"},
+        {"name_en": "Tennessee", "name_ar": "تينيسي"},
+        {"name_en": "Texas", "name_ar": "تكساس"},
+        {"name_en": "Utah", "name_ar": "يوتا"},
+        {"name_en": "Vermont", "name_ar": "فيرمونت"},
+        {"name_en": "Virginia", "name_ar": "فرجينيا"},
+        {"name_en": "Washington", "name_ar": "واشنطن"},
+        {"name_en": "West Virginia", "name_ar": "فيرجينيا الغربية"},
+        {"name_en": "Wisconsin", "name_ar": "ويسكونسن"},
+        {"name_en": "Wyoming", "name_ar": "وايومنغ"},
+        {"name_en": "District of Columbia", "name_ar": "مقاطعة كولومبيا"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+    "Core": true,
+    "Area": true,
+    "Authentication": true,
+    "Authorization": true,
+    "Setting": true,
+    "Transaction": true,
+    "User": true,
+    "Log": true,
+    "Page": true,
+    "Translation": true,
+    "Apps": true,
+    "Catalog": true,
+    "Category": true
+}
